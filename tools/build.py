@@ -36,6 +36,25 @@ ICON_LINKS = (
 HEAD_EXTRA = '<meta name="viewport" content="width=device-width, initial-scale=1">\n' + ICON_LINKS
 
 
+# Coming back with the browser's back button restores the work page from cache with the
+# slide-out still applied; put the content back right away.
+RESTORE_JS = (
+    "<script>addEventListener('pageshow',function(e){if(!e.persisted)return;"
+    "document.querySelectorAll('header ~ *').forEach(function(el){el.style.transition='none';"
+    "el.style.transform='';el.style.opacity=''});});</script>\n"
+)
+
+
+# The brush loader is for first visits only. Hide it before first paint when the visitor
+# comes from another page of the site (the canvas did this with an image onload hack,
+# which fires too late on the real site).
+SKIP_LOADER = (
+    "<script>try{if(document.referrer&&new URL(document.referrer).origin===location.origin)"
+    "document.documentElement.classList.add('hc-skip')}catch(e){}</script>\n"
+    "<style>html.hc-skip #hc-loader{display:none!important}</style>\n"
+)
+
+
 def load_blobmap(path):
     m = {}
     for line in open(path, encoding="utf-8"):
@@ -108,6 +127,9 @@ def build_board(name, boards, blobmap, used, out):
     for board, route in ROUTE.items():
         doc = re.sub(rf'href="{re.escape(board)}(#[^"]*)?"', lambda mm, r=route: f'href="{r}{mm.group(1) or ""}"', doc)
     doc = common_fixes(doc)
+    if name == "Main.dc.html":
+        doc = doc.replace("</body>", RESTORE_JS + "</body>")
+        doc = doc.replace("</head>", SKIP_LOADER + "</head>", 1)
     if "_blob" in doc or ".dc.html" in doc:
         raise SystemExit(f"{name}: unresolved canvas reference left in output")
 
@@ -125,6 +147,10 @@ def fix_case_study(path):
     )
     s = s.replace(f'href="{CANVAS_URL}"', 'href="/"')
     s = re.sub(r'<link rel="icon"[^>]*href="brand/favicon.png"[^>]*>', ICON_LINKS.strip(), s)
+    # The slide-out script looked for links to the canvas artifact; on the site they point at /.
+    s = s.replace("\"a[href*='\"+HOME+\"']\"", "\"a[href^='/']:not([href^='//'])\"")
+    # Load the heavy prototype iframes only when they come near the screen.
+    s = re.sub(r'<iframe(?![^>]*loading=)', '<iframe loading="lazy"', s)
     s = common_fixes(s)
     if "claude.ai/artifact" in s:
         raise SystemExit(f"{path}: artifact link left in output")

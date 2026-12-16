@@ -4705,7 +4705,7 @@ body{font-size:14px}
 <div class="wide">
   <div class="jtabs" role="tablist" aria-label="Journeys"><button role="tab" type="button" aria-selected="true" data-j="ai">AI Assistant · claim</button><button role="tab" type="button" aria-selected="false" data-j="vit">Vitality · health review</button></div>
   <div class="demo ai" data-j="ai">
-    <div class="iphone" id="phoneAI"><div class="body"><div class="scr"><div class="island"></div><iframe id="fAI" title="AIA AI Assistant claim journey prototype" src="proto/assistant-phone.html" scrolling="no"></iframe><div class="home"></div></div></div></div>
+    <div class="iphone" id="phoneAI"><div class="body"><div class="scr"><div class="island"></div><iframe loading="lazy" id="fAI" title="AIA AI Assistant claim journey prototype" src="proto/assistant-phone.html" scrolling="no"></iframe><div class="home"></div></div></div></div>
     <div class="ctrl">
       
       <p>Filing a claim is stressful, so the loudest moment is the confirmation. Amounts never animate.</p>
@@ -4721,9 +4721,9 @@ body{font-size:14px}
   </div>
 
   <div class="demo vit flip" data-j="vit" hidden>
-    <div class="iphone" id="phoneVit"><div class="body"><div class="scr"><div class="island"></div><iframe class="shot" title="Vitality Health Review screen, blurred" src="proto/vitality-screen.html" scrolling="no" tabindex="-1" aria-hidden="true"></iframe><div class="veil"></div>
+    <div class="iphone" id="phoneVit"><div class="body"><div class="scr"><div class="island"></div><iframe loading="lazy" class="shot" title="Vitality Health Review screen, blurred" src="proto/vitality-screen.html" scrolling="no" tabindex="-1" aria-hidden="true"></iframe><div class="veil"></div>
       <span class="private">internal work</span>
-      <div class="facecard"><iframe id="fFace" title="Animated rating face" src="proto/faces.html" scrolling="no"></iframe><b id="faceName">Excellent</b><span id="faceNote">Heart eyes pump out together</span></div>
+      <div class="facecard"><iframe loading="lazy" id="fFace" title="Animated rating face" src="proto/faces.html" scrolling="no"></iframe><b id="faceName">Excellent</b><span id="faceNote">Heart eyes pump out together</span></div>
       <div class="home"></div></div></div></div>
     <div class="ctrl">
       
@@ -5055,7 +5055,7 @@ html.pt-out body>*:not(.pf-h):not(script):not(style){transition:transform .18s c
   function arrive(){H.classList.remove("pt-out");if(reduce)return;H.classList.add("pt-in");setTimeout(function(){H.classList.remove("pt-in")},400)}
   arrive();addEventListener("pageshow",function(e){if(e.persisted)arrive()});
   document.addEventListener("click",function(e){
-    var a=e.target.closest&&e.target.closest("a[href*='"+HOME+"']");
+    var a=e.target.closest&&e.target.closest("a[href^='/']:not([href^='//'])");
     if(!a||a.dataset.ptGo||reduce||e.metaKey||e.ctrlKey||e.shiftKey)return;
     e.preventDefault();H.classList.remove("pt-in");H.classList.add("pt-out");
     setTimeout(function(){a.dataset.ptGo=1;a.click();delete a.dataset.ptGo;setTimeout(function(){H.classList.remove("pt-out")},1200)},180);

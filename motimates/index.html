@@ -264,7 +264,7 @@ html.pt-out body>*:not(.pf-h):not(script):not(style){transition:transform .18s c
   function arrive(){H.classList.remove("pt-out");if(reduce)return;H.classList.add("pt-in");setTimeout(function(){H.classList.remove("pt-in")},400)}
   arrive();addEventListener("pageshow",function(e){if(e.persisted)arrive()});
   document.addEventListener("click",function(e){
-    var a=e.target.closest&&e.target.closest("a[href*='"+HOME+"']");
+    var a=e.target.closest&&e.target.closest("a[href^='/']:not([href^='//'])");
     if(!a||a.dataset.ptGo||reduce||e.metaKey||e.ctrlKey||e.shiftKey)return;
     e.preventDefault();H.classList.remove("pt-in");H.classList.add("pt-out");
     setTimeout(function(){a.dataset.ptGo=1;a.click();delete a.dataset.ptGo;setTimeout(function(){H.classList.remove("pt-out")},1200)},180);
