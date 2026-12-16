@@ -28,12 +28,12 @@ CASE_URLS = {
     "https://claude.ai/artifact/VpwhtVnzGgQfW3JFzzqDZv": "/delight/",
     "https://claude.ai/artifact/5XXebSTMSAhVBNbomVS8R7": "/motimates/",
 }
-HEAD_EXTRA = (
-    '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+ICON_LINKS = (
     '<link rel="icon" type="image/svg+xml" href="/brand/favicon.svg">\n'
     '<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png">\n'
     '<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">\n'
 )
+HEAD_EXTRA = '<meta name="viewport" content="width=device-width, initial-scale=1">\n' + ICON_LINKS
 
 
 def load_blobmap(path):
@@ -124,6 +124,7 @@ def fix_case_study(path):
         s,
     )
     s = s.replace(f'href="{CANVAS_URL}"', 'href="/"')
+    s = re.sub(r'<link rel="icon"[^>]*href="brand/favicon.png"[^>]*>', ICON_LINKS.strip(), s)
     s = common_fixes(s)
     if "claude.ai/artifact" in s:
         raise SystemExit(f"{path}: artifact link left in output")
