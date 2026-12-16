@@ -253,21 +253,21 @@ addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);spy
 </script>
 <!-- page transition: slide in from the right on arrival, slide out to the right when going back to work -->
 <style id="pt-css">
-html.pt-in body>*:not(.pf-h):not(script):not(style){animation:ptIn .55s cubic-bezier(.2,.8,.2,1) backwards}
-@keyframes ptIn{from{opacity:0;transform:translate3d(40px,0,0)}}
-html.pt-out body>*:not(.pf-h):not(script):not(style){transition:transform .42s cubic-bezier(.6,0,.2,1),opacity .42s ease;transform:translate3d(40px,0,0);opacity:0}
+html.pt-in body>*:not(.pf-h):not(script):not(style){animation:ptIn .28s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes ptIn{from{opacity:0;transform:translate3d(24px,0,0)}}
+html.pt-out body>*:not(.pf-h):not(script):not(style){transition:transform .18s cubic-bezier(.5,0,.75,0),opacity .18s ease-in;transform:translate3d(24px,0,0);opacity:0}
 @media (prefers-reduced-motion:reduce){html.pt-in body,html.pt-out body>*:not(.pf-h):not(script):not(style){animation:none!important;transition:none!important;transform:none!important;opacity:1!important}}
 </style>
 <script>
 (function(){
   var HOME="3EAfC5cSFHb2LU8uK5rx2M",H=document.documentElement,reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function arrive(){H.classList.remove("pt-out");if(reduce)return;H.classList.add("pt-in");setTimeout(function(){H.classList.remove("pt-in")},700)}
+  function arrive(){H.classList.remove("pt-out");if(reduce)return;H.classList.add("pt-in");setTimeout(function(){H.classList.remove("pt-in")},400)}
   arrive();addEventListener("pageshow",function(e){if(e.persisted)arrive()});
   document.addEventListener("click",function(e){
     var a=e.target.closest&&e.target.closest("a[href*='"+HOME+"']");
     if(!a||a.dataset.ptGo||reduce||e.metaKey||e.ctrlKey||e.shiftKey)return;
     e.preventDefault();H.classList.remove("pt-in");H.classList.add("pt-out");
-    setTimeout(function(){a.dataset.ptGo=1;a.click();delete a.dataset.ptGo;setTimeout(function(){H.classList.remove("pt-out")},1200)},420);
+    setTimeout(function(){a.dataset.ptGo=1;a.click();delete a.dataset.ptGo;setTimeout(function(){H.classList.remove("pt-out")},1200)},180);
   },true);
 })();
 </script>
