@@ -135,7 +135,7 @@ figure{margin:0}
 @keyframes igd{0%,1%{background:#4b4bc8}99%,100%{background:#4b4bc8}}
 @media (max-width:820px){.rail .p img{height:300px}.rt{padding-left:24px}}
 
-.hzb{position:relative;aspect-ratio:1024/820;margin:24px -64px 0;width:calc(100% + 128px)}
+.hzb{position:relative;aspect-ratio:1024/820;margin:24px 0 0 calc(2.241% - 30.57px);width:calc(100% + 64px)}
 .hzb .cap,.hzb .tl,.hzb .h2,.hzb .role,.hzb .hzh,.hzb .vlab,.hzb>div,.hzb>p{z-index:6}
 .hzb>*{position:absolute;margin:0}
 .hzb img{display:block;height:auto;max-width:none}
@@ -246,11 +246,54 @@ figure{margin:0}
 .hero .ix .nm{white-space:nowrap}.hero .ix .k{white-space:normal;max-width:180px;line-height:1.4}
 .vid .pc{width:clamp(40px,10cqw,56px);height:auto}.vid .pc svg{width:clamp(14px,3cqw,18px);height:auto}.vid .pl{left:clamp(14px,4cqw,28px);bottom:clamp(14px,4cqw,26px);gap:clamp(8px,2.4cqw,14px)}
 </style>
+<script>(function(){
+var H=document.documentElement;
+function rank(u){try{u=new URL(u,location.href)}catch(e){return null}
+if(u.origin!==location.origin)return null;var p=u.pathname;
+if(p==="/"||p==="/index.html")return 0;if(/^\/(delight|motimates)\//.test(p))return .5;
+if(/^\/craft\//.test(p))return 1;if(/^\/about\//.test(p))return 2;return null}
+function tab(r){return r===null?null:Math.floor(r)}
+function from(){var a=window.navigation&&navigation.activation;
+if(a){if(a.from&&a.from.url)return a.from.url;if(a.navigationType)return null}
+return document.referrer||null}
+function apply(){var f=from(),rf=f?rank(f):null,rt=rank(location.href);
+if(rf===null||rt===null){H.removeAttribute("data-hc-from");return false}
+H.classList.add("hc-nav");H.setAttribute("data-dir",rt<rf?"back":"fwd");
+var tf=tab(rf),tt=tab(rt);if(tf!==tt){H.setAttribute("data-hc-from","");H.style.setProperty("--hc-from",tf)}else H.removeAttribute("data-hc-from");
+return true}
+apply();
+function offTop(){var h=document.querySelector("[data-site-header]");if(h)h.style.viewTransitionName=h.getBoundingClientRect().bottom<=0?"none":""}
+addEventListener("pagereveal",function(e){if(!e.viewTransition)return;if(!apply()){e.viewTransition.skipTransition();return}offTop();
+e.viewTransition.finished.then(function(){var h=document.querySelector("[data-site-header]");if(h)h.style.viewTransitionName=""})});
+addEventListener("pageswap",function(e){if(e.viewTransition)offTop()});
+})();</script>
+<style id="hc-vt">
+@view-transition{navigation:auto}
+[data-site-header]{view-transition-name:hc-header}
+::view-transition-group(hc-header),::view-transition-new(hc-header){animation:none}
+::view-transition-old(hc-header){display:none}
+::view-transition-old(hc-header):only-child{display:block;animation:hc-fade .18s cubic-bezier(.4,0,1,1) reverse both}
+::view-transition-new(hc-header):only-child{animation:hc-fade .23s .07s cubic-bezier(.2,.8,.2,1) both}
+@keyframes hc-fade{from{opacity:0}}
+::view-transition-old(root){animation:hc-out .18s cubic-bezier(.4,0,1,1) both}
+::view-transition-new(root){animation:hc-in .23s .07s cubic-bezier(.2,.8,.2,1) both}
+html[data-dir=back]::view-transition-old(root){animation-name:hc-out-back}
+html[data-dir=back]::view-transition-new(root){animation-name:hc-in-back}
+@keyframes hc-out{to{opacity:0;transform:translateX(-32px)}}
+@keyframes hc-in{from{opacity:0;transform:translateX(32px)}}
+@keyframes hc-out-back{to{opacity:0;transform:translateX(32px)}}
+@keyframes hc-in-back{from{opacity:0;transform:translateX(-32px)}}
+html.hc-nav .in:not(.qiao),html.hc-nav .ink,html.hc-nav .fi{animation:none!important}
+html.hc-nav .qiao{animation-name:none,drift!important}
+html[data-hc-from] .nav{--from:var(--hc-from)!important}
+html:not([data-hc-from]) .nav::after{animation:none!important}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+</style>
 </head>
 <body>
 <div class="page" style="font-family: Poppins, system-ui, sans-serif; color: #14181c; background: #fcfcfd; min-height: 100vh">
 
-<header class="wrap" style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 32px 80px; align-items: center; display: grid; grid-template-columns: 1fr auto 1fr; gap: 24px">
+<header data-site-header class="wrap" style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 32px 80px; align-items: center; display: grid; grid-template-columns: 1fr auto 1fr; gap: 24px">
 <a href="/" style="display: flex; align-items: center; gap: 8px; justify-self: start" aria-label="Hannah Cheng 巧兒, home">
 <span aria-hidden="true" style="display: block; width: 56px; height: 56px; background-color: currentColor; transition: background-color .25s; -webkit-mask: url(/assets/hc-logo-black.svg) center / contain no-repeat; mask: url(/assets/hc-logo-black.svg) center / contain no-repeat"></span>
 <span aria-hidden="true" style="writing-mode: vertical-rl; font-family: 'Noto Serif TC', serif; font-weight: 900; font-size: 21px; line-height: 1; letter-spacing: 0.02em">巧兒</span>

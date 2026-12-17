@@ -883,156 +883,6 @@ body{font-size:14px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <script>try{history.scrollRestoration="manual"}catch(e){}if(!location.hash){scrollTo(0,0);addEventListener("load",function(){scrollTo(0,0);setTimeout(function(){scrollTo(0,0)},300)})}</script>
-</head>
-<body>
-
-<header class="pf-h">
-<a class="pf-logo" href="/" aria-label="Hannah Cheng 巧兒, home"><img src="brand/logo.svg" alt="" width="56" height="56"><span aria-hidden="true">巧兒</span></a>
-<nav class="pf-nav" aria-label="Site"><a href="/" aria-current="page">work</a><a href="/craft/">craft</a><a href="/about/">about</a></nav>
-<div class="pf-ics"><a href="https://www.linkedin.com/in/hannah-cheng-hau-yi" aria-label="LinkedIn" class="ic" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a><a href="https://github.com/hhycheng" aria-label="GitHub" class="ic" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a><a href="mailto:hhycheng@stanford.edu" aria-label="Email" class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></div>
-</header>
-
-<nav class="toc" aria-label="Sections">
-  <a href="#overview">overview</a><a href="#problem">problem</a><a href="#workshop">workshop</a><a href="#decisions">key decisions</a><a href="#solution">solution</a><a href="#tokens">tokens</a><a href="#prototypes">prototypes</a><a href="#skill">the skill</a><a href="#outcome">outcome</a><a href="#thanks">thank you</a>
-</nav>
-
-<div class="wide cover-w">
-  <a class="pf-top-back" href="/"><span aria-hidden="true">←</span> work</a>
-  <div class="cover" role="img" aria-label="AIA Design logo animation">
-    <div id="logo"></div>
-  </div>
-  <p class="credit">Logo animation from <a href="https://design.aia.com/" target="_blank" rel="noopener">AIA Design</a>, the home of the Qi design system</p>
-</div>
-
-<div class="col">
-  <div class="head">
-    <div class="client"><i aria-hidden="true"></i>AIA Group</div>
-    <h1>Delight Motion at AIA</h1>
-  </div>
-  <dl class="meta">
-    <div><dt>timeline</dt><dd>jun to aug 2026</dd></div>
-    <div><dt>role</dt><dd>ux &amp; design engineering intern</dd></div>
-    <div><dt>team</dt><dd>ux team · aia group hq, hong kong</dd></div>
-    <div><dt>skills</dt><dd>motion design · design systems · engineering · figma make · figma motion</dd></div>
-  </dl>
-
-</div>
-<div class="wide">
-  <section class="ov" id="overview">
-    <h2>overview</h2>
-    <p>Qi, AIA's design system, serves 18 business units across Asia and Oceania. I defined what delight should mean for an insurance company, then built the framework, tokens and tooling to make it repeatable. The bigger goal: making the design workflow AI-native, with AI tools built into how designers ideate, prototype and hand off.</p>
-  <div class="owned"><span class="lab">what i owned</span><span>Workshop research</span><span>Delight framework</span><span>Motion principles</span><span>Token mapping</span><span>Coded prototypes</span><span>AI skill</span><span>Handover</span></div>
-  <div class="made">
-    <a href="#decisions"><span class="g" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M2 4 Q9 22 16 4" fill="none" stroke="#18181a" stroke-width="1.6" stroke-linecap="round"/></svg></span><b>The Delight Curve</b><span>How loud motion gets at each stage of a journey</span><i class="go" aria-hidden="true">→</i></a>
-    <a href="#tokens"><span class="g" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18"><rect x="2" y="4" width="14" height="2.4" rx="1.2" fill="#18181a"/><rect x="2" y="8" width="9" height="2.4" rx="1.2" fill="#18181a" opacity=".55"/><rect x="2" y="12" width="5" height="2.4" rx="1.2" fill="#d31145"/></svg></span><b>Motion tokens</b><span>Duration and easing tokens added to Qi</span><i class="go" aria-hidden="true">→</i></a>
-    <a href="#skill"><span class="g" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 1.5 L10.6 7.4 L16.5 9 L10.6 10.6 L9 16.5 L7.4 10.6 L1.5 9 L7.4 7.4Z" fill="#18181a"/></svg></span><b>The delight skill</b><span>An AI tool that turns static screens into an on-spec prototype</span><i class="go" aria-hidden="true">→</i></a>
-  </div>
-  </section>
-</div>
-
-<div class="col">
-  <section class="sec" id="problem">
-    <h2>the problem</h2>
-    <div class="vs">
-      <div class="vs-a"><span class="lab">what the industry said</span><img src="img/awards.png" alt="Red Dot winner 2025, designed with AIA Qi Design System, and iF Design Award 2026"><p>Red Dot 2025 and iF 2026, for products built on Qi.</p></div>
-      <div class="vs-mid" aria-hidden="true">vs</div>
-      <div class="vs-b"><span class="lab">what stakeholders said</span><div class="said"><span>"Too functional."</span><span>"Only white and grey..."</span><span>"Clean but not engaging."</span><span>"太普通"</span><span>"Our journey is not engaging..."</span></div></div>
-    </div>
-    <p>Delight was already a Qi principle, but nobody had defined it, so every market read it differently or skipped it. And insurance is a hard place for delight: people open the app when something has gone wrong.</p>
-    <div class="hmw"><div class="lab">how might we</div><p>Make AIA's products feel great to use without making them feel any less trustworthy, the same way across 18 markets?</p></div>
-  </section>
-
-  <section class="sec" id="workshop">
-    <h2>workshop</h2>
-    <p>I ran a FigJam workshop with about 15 designers and front-end developers from the UX team and several BUs, on the AIA Assistant claim journey. Everyone worked through four steps: choose a moment, name the emotion, pick an expression mode (motion, haptics, copy and so on), then come up with the idea. Then they voted on the step that made them stall the most, and told me what they wished they'd had.</p>
-  </section>
-</div>
-<div class="wide">
-  <figure class="wsfig"><div class="blurbox"><img src="img/workshop.png" alt="FigJam workshop board with journeys, sticky notes and designer feedback, blurred"><span>internal work</span></div><figcaption>The workshop board: one journey per person, plus their feedback.</figcaption></figure>
-  <div class="ins">
-    <div class="in">
-      <div class="sticky y"><span>"Difficult to know where is most appropriate to add delight."</span></div>
-      <b>Nobody knew where delight belongs</b>
-      <p>Some worried it would backfire at the wrong moment.</p>
-      <div class="to"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 7 Q14 30 24 7" fill="none" stroke="#d31145" stroke-width="2.4" stroke-linecap="round"/></svg><span><em>So I built</em><a href="#curve">The Delight Curve</a></span><i class="go" aria-hidden="true">↓</i></div>
-      <small>Every market shares the same journeys, so one curve works stage by stage.</small>
-    </div>
-    <div class="in">
-      <div class="sticky p"><span>"Too many ideas on creating emotion, but don't know which is the most suitable one."</span></div>
-      <b>One moment, a dozen versions</b>
-      <p>The same element got delighted in completely different ways.</p>
-      <div class="to"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="4" y="6" width="20" height="4" rx="2" fill="#4b4bc8"/><rect x="4" y="12" width="13" height="4" rx="2" fill="#a9a9ec"/><rect x="4" y="18" width="7" height="4" rx="2" fill="#d31145"/></svg><span><em>So I built</em><a href="#tokens">Mapped tokens</a></span><i class="go" aria-hidden="true">↓</i></div>
-      <small>A shared language between design and dev, not hand-picked values.</small>
-    </div>
-    <div class="in">
-      <div class="sticky b"><span>"No skills to create motion."</span><span class="s2">"1 prompt, a result that looks really good."</span></div>
-      <b>Ideation was the hardest step</b>
-      <p>People wanted inspiration, and a fast way to see it move.</p>
-      <div class="to"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3 L16.4 11.6 L25 14 L16.4 16.4 L14 25 L11.6 16.4 L3 14 L11.6 11.6Z" fill="#4b4bc8"/></svg><span><em>So I built</em><a href="#skill">The delight skill</a></span><i class="go" aria-hidden="true">↓</i></div>
-      <small>It generates ideas and a scaffolded prototype. Designers keep the final call.</small>
-    </div>
-  </div>
-  <div class="reframe">
-    <div class="rf-l"><span class="lab">the reframe</span><p>Built for the BU designer who has to use it, so they can apply the standard to their own journeys in minutes, without booking the central team.</p></div>
-    <div class="rf-r" aria-label="From passive documentation to an applied tool"><span class="old">passive documentation</span><span class="ar">→</span><span class="new2">applied tool</span></div>
-  </div>
-</div>
-<div class="col">
-  <section class="sec" id="decisions">
-    <h2>key decisions</h2>
-  </section>
-</div>
-<div class="wide">
-  <div class="dec">
-    <div class="card"><span class="n">01</span><h3>Define delight as trust, not celebration</h3><p>After studying Apple, Duolingo, Revolut and Phantom, I landed on this: for AIA, delight is polish you feel as reassurance. No confetti on a claim.</p></div>
-    <div class="card"><span class="n">02</span><h3>Focus on motion, the one lever that scales</h3><p>Of motion, illustration, copy and bigger product moments, motion is the only one that plays out over time, and it lifts journeys that already exist.</p></div>
-    <div class="card span stack" id="curve">
-      <div><span class="n">03</span><h3 style="margin-top:8px">The Delight Curve</h3><p style="margin-top:8px;max-width:60ch">Loud when you arrive and when you finish, nearly silent while you work. Every journey has the same shape, just different heights. It's intensity, not quantity.</p></div>
-      <div class="curve">
-        <svg viewBox="0 0 620 300" role="img" aria-labelledby="ct"><title id="ct">The Delight Curve: motion volume over time. Loud at Welcome and Complete, quietest at Act</title>
-          <g font-family="Geist, sans-serif" font-size="12" fill="#8a8a92">
-            <text x="52" y="50" text-anchor="end">loud</text><text x="52" y="226" text-anchor="end">quiet</text>
-            <text x="18" y="140" transform="rotate(-90 18 140)" text-anchor="middle" font-family="Geist Mono, monospace" font-size="10.5" letter-spacing="1.5">MOTION VOLUME</text>
-            <text x="596" y="272" text-anchor="end" font-family="Geist Mono, monospace" font-size="10.5" letter-spacing="1.5">TIME</text>
-          </g>
-          <path d="M64 22 V240 H600" fill="none" stroke="#cfcfd4" stroke-width="1.4"/>
-          <path d="M60 28 L64 20 L68 28 M592 236 L600 240 L592 244" fill="none" stroke="#cfcfd4" stroke-width="1.4"/>
-          <line x1="64" y1="60" x2="590" y2="60" stroke="#e4e4e8" stroke-dasharray="3 4"/>
-          <line x1="64" y1="196" x2="590" y2="196" stroke="#e4e4e8" stroke-dasharray="3 4"/>
-          <g id="vgrid" stroke="#ececef" stroke-dasharray="2 4"></g>
-          <path id="cpath2" fill="none" stroke="#b9b9c0" stroke-width="2" stroke-dasharray="7 6"/>
-          <path id="cpath" fill="none" stroke="#d31145" stroke-width="3" stroke-linecap="round"/>
-          <g id="cdots"></g>
-        </svg>
-        <div class="stg" role="group" aria-label="Stage">
-          <button type="button" data-i="0">Welcome</button><button type="button" data-i="1">Find</button><button type="button" data-i="2" aria-pressed="true">Act</button><button type="button" data-i="3">Review</button><button type="button" data-i="4">Complete</button>
-        </div>
-        <div class="legend"><span><i class="ln"></i>The Delight Curve</span><span><i class="ln d"></i>A specific journey: same shape, its own heights</span></div><p class="sd" id="sd" aria-live="polite"></p>
-      </div>
-      <div class="dials"><div class="lab dl">four dials · what sets the volume of a moment</div>
-        <div><svg class="anim a-amp" viewBox="0 0 80 32" aria-hidden="true"><circle cx="14" cy="22" r="5" fill="#c9c9cf"/><line x1="20" y1="20" x2="56" y2="12" stroke="#a1a1a8" stroke-dasharray="3 3"/><circle cx="64" cy="10" r="8" fill="#d31145"/></svg><b>Amplitude</b><span>How far it travels: position, scale, rotation, opacity</span></div>
-        <div><svg class="anim a-dur" viewBox="0 0 80 32" aria-hidden="true"><rect x="8" y="14" width="64" height="5" rx="2.5" fill="#e6e6ea"/><rect x="8" y="14" width="38" height="5" rx="2.5" fill="#d31145"/><line x1="8" y1="8" x2="8" y2="11" stroke="#a1a1a8"/><line x1="46" y1="8" x2="46" y2="11" stroke="#a1a1a8"/></svg><b>Duration</b><span>Time on screen</span></div>
-        <div><svg class="anim a-char" viewBox="0 0 80 32" aria-hidden="true"><path pathLength="100" d="M6 28 C30 28 38 6 74 6" fill="none" stroke="#4b4bc8" stroke-width="3" stroke-linecap="round"/><line x1="6" y1="29" x2="74" y2="29" stroke="#e6e6ea"/></svg><b>Character</b><span>The easing curve</span></div>
-        <div><svg class="anim a-cho" viewBox="0 0 80 32" aria-hidden="true"><rect x="10" y="5" width="40" height="5" rx="2.5" fill="#d31145"/><rect x="20" y="14" width="40" height="5" rx="2.5" fill="#e8798f"/><rect x="30" y="23" width="40" height="5" rx="2.5" fill="#f3b8c5"/></svg><b>Choreography</b><span>Order, offset and grouping</span></div>
-      </div>
-      <p class="dialnote">Volume is the sum of the four dials. Each stage gets a target, and every motion has to land near it.</p>
-    </div>
-    <div class="card span">
-      <div><span class="n">04</span><h3 style="margin-top:8px">Build on Qi's tokens, only fill real gaps</h3><p style="margin-top:8px">My first prototype looked good, but every timing in it was made up, so no market could reuse it. I rebuilt it on Qi's scale and only proposed tokens where there was a real gap.</p></div>
-      <figure class="v1" style="margin:0"><img src="img/after.jpg" alt="Rebuilt claim journey with live sliders on Qi motion tokens used as-is"><figcaption>Rebuilt on Qi's tokens, with live sliders to feel each one</figcaption></figure>
-    </div>
-  </div>
-</div>
-
-<div class="col">
-  <section class="sec" id="solution">
-    <h2>solution</h2>
-    <p>Does it move like the real thing? Does it help the task? Does it create the right feeling at the right moment? I learned these by refining the team's animated icons, where most of my changes were about making the motion more natural.</p>
-  </section>
-</div>
-<div class="wide">
-  <div class="icons" id="icons">
-    <div class="icon"><div class="pair"><div class="tile" aria-hidden="true"><em>given</em><svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
 <style>
 
 @keyframes bh_kf_Vector_2_transform_0 {
@@ -1045,12 +895,6 @@ body{font-size:14px}
 }
 #bh_Vector_2 { transform-origin: 0 0; animation: bh_kf_Vector_2_transform_0 2s linear infinite; }
 </style>
-<g id="bh_heart">
-<path id="bh_Vector" opacity="0.2" transform="translate(2 50.4908)" d="M60 4.00626C60 4.51897 59.2724 5.00759 57.942 5.45958C53.5877 6.94952 42.7177 8 30.0038 8C22.446 8 15.5398 7.628 10.2663 7.0112C9.40258 6.90712 8.57921 6.80304 7.81123 6.68739C2.96301 5.97904 0 5.03843 0 3.9947C0 3.12059 2.08518 2.32068 5.62371 1.66727C7.86568 1.2519 10.7057 0.891459 13.9767 0.616793C15.5473 0.482833 17.2063 0.366221 18.9488 0.274666C20.2716 0.208168 21.6367 0.146488 23.0431 0.104084C24.9903 0.0433682 26.9994 0.00674624 29.0846 0H29.9897C34.7356 0 39.2204 0.146488 43.2115 0.409589C43.7945 0.451994 44.371 0.488616 44.9258 0.537767C45.2967 0.56186 45.6534 0.5927 46.0233 0.623539C49.2943 0.891459 52.1334 1.2519 54.3904 1.67402C57.9148 2.33321 60 3.13312 60 4.00048V4.00626Z" fill="#14181C" fill-opacity="0.5"/>
-<path id="bh_Vector_2" transform="translate(7.17313 6)" d="M47.4652 12.0162C47.4172 5.33299 42.0647 -0.0476265 35.5117 0.000317936C29.0709 0.0473574 25.9337 4.49532 24.5858 7.3358C24.262 8.01878 23.2814 8.00792 22.9883 7.31137C21.7996 4.48808 18.8216 0.121536 11.7784 0.172194C5.22446 0.220138 -0.0485123 5.67674 0.000336681 12.3609C0.024761 15.7713 1.43233 18.8397 3.67305 21.0234L3.67124 21.0243L22.4166 39.321C23.2606 40.1442 24.6102 40.1342 25.4425 39.2984L43.92 20.7322L43.9182 20.7313C46.1273 18.5159 47.4905 15.4266 47.4652 12.0162Z" fill="#E00842"/>
-</g>
-</svg>
-</div><div class="tile mine" aria-hidden="true"><em>mine</em><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
 <style>
 
 @keyframes h_kf_Vector_2_transform_0 {
@@ -1082,12 +926,6 @@ body{font-size:14px}
   animation: h_kf_Vector_2_transform_0 2s linear infinite;
 }
 </style>
-<g id="h_heart">
-<path id="h_Vector" opacity="0.2" transform="translate(2 50.4908)" d="M60 4.00626C60 4.51897 59.2724 5.00759 57.942 5.45958C53.5877 6.94952 42.7177 8 30.0038 8C22.446 8 15.5398 7.628 10.2663 7.0112C9.40258 6.90712 8.57921 6.80304 7.81123 6.68739C2.96301 5.97904 0 5.03843 0 3.9947C0 3.12059 2.08518 2.32068 5.62371 1.66727C7.86568 1.2519 10.7057 0.891459 13.9767 0.616793C15.5473 0.482833 17.2063 0.366221 18.9488 0.274666C20.2716 0.208168 21.6367 0.146488 23.0431 0.104084C24.9903 0.0433682 26.9994 0.00674624 29.0846 0H29.9897C34.7356 0 39.2204 0.146488 43.2115 0.409589C43.7945 0.451994 44.371 0.488616 44.9258 0.537767C45.2967 0.56186 45.6534 0.5927 46.0233 0.623539C49.2943 0.891459 52.1334 1.2519 54.3904 1.67402C57.9148 2.33321 60 3.13312 60 4.00048V4.00626Z" fill="#14181C" fill-opacity="0.5"/>
-<path id="h_Vector_2" transform="translate(7.17313 6)" d="M47.4652 12.0162C47.4172 5.33299 42.0647 -0.0476265 35.5117 0.000317936C29.0709 0.0473574 25.9337 4.49532 24.5858 7.3358C24.262 8.01878 23.2814 8.00792 22.9883 7.31137C21.7996 4.48808 18.8216 0.121536 11.7784 0.172194C5.22446 0.220138 -0.0485123 5.67674 0.000336681 12.3609C0.024761 15.7713 1.43233 18.8397 3.67305 21.0234L3.67124 21.0243L22.4166 39.321C23.2606 40.1442 24.6102 40.1342 25.4425 39.2984L43.92 20.7322L43.9182 20.7313C46.1273 18.5159 47.4905 15.4266 47.4652 12.0162Z" fill="#E00842"/>
-</g>
-</svg></div></div><b>Heartbeat</b><span>The given pump was linear, with the second beat bigger. I made the first beat bigger and the second follow close behind, like a real heartbeat.</span></div>
-    <div class="icon"><div class="pair"><div class="tile" aria-hidden="true"><em>given</em><svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
 <style>
 
 @keyframes bc_kf_shadow_transform_0 {
@@ -3817,76 +3655,6 @@ body{font-size:14px}
     bc_kf_small_coin_5_opacity_0 2s linear infinite;
 }
 </style>
-<g id="bc_coin-reward">
-<path id="bc_shadow" opacity="0.2" transform="translate(4 47.9088)" d="M60 5.00711C60 5.64847 59.2735 6.2594 57.9421 6.82363C53.5878 8.68684 42.719 10 30.0032 10C22.447 10 15.5406 9.53522 10.266 8.76396C9.40106 8.63406 8.57876 8.50416 7.81185 8.36005C2.96329 7.47513 0 6.29796 0 4.9929C0 3.90096 2.0856 2.90035 5.62403 2.08444C7.86724 1.56485 10.7048 1.11428 13.9769 0.77127C15.547 0.602811 17.2065 0.458697 18.9491 0.343008C20.272 0.259793 21.6375 0.18267 23.0435 0.129899C24.9906 0.0527734 26.9995 0.00811853 29.085 0H29.9904C34.7367 0 39.221 0.182671 43.2111 0.511471C43.7948 0.564242 44.37 0.610931 44.926 0.67182C45.2967 0.702265 45.6524 0.740821 46.0231 0.779384C49.2931 1.11427 52.1328 1.56486 54.3888 2.09256C57.9144 2.91659 59.9979 3.91719 59.9979 5.00102V5.00914L60 5.00711Z" fill="#14181C" fill-opacity="0.5"/>
-<g id="bc_gift_box_top" transform="translate(8.60498 31.7939)">
-<g id="bc_box_lid" transform="translate(-8.56675e-05 4.05898)">
-<path id="bc_Vector" transform="translate(12.952 1.94377e-05)" d="M0 6.57616L1.49376 9.15871L7.09873 2.5586L5.95122 0L0 6.57616Z" fill="#E84671"/>
-<path id="bc_Vector_2" transform="translate(0.00191579 1.94377e-05)" d="M18.901 0L8.23109 4.56194L0 12.621L12.9454 6.5805L18.901 0Z" fill="#860528"/>
-<path id="bc_Vector_3" transform="translate(-8.56675e-05 6.57821)" d="M0 6.04484L1.76377 8.11132L14.4457 2.59127L12.9542 0L0 6.04484Z" fill="#B30635"/>
-</g>
-<g id="bc_ribbon" transform="translate(0.131344 1.68737e-05)">
-<path id="bc_Vector_4" transform="translate(2.98306 14.0301)" d="M0 1.19112L2.62825 0L4.43779 2.19714L2.09258 3.2184L0 1.18894V1.19112Z" fill="#F7C926"/>
-<path id="bc_Vector_5" transform="translate(2.98306 6.52834)" d="M0 8.69273L7.79117 0.953761L10.021 0L2.62825 7.50161L0 8.69273Z" fill="#F7C926"/>
-<path id="bc_Vector_6" transform="translate(15.7583 5.96693)" d="M0.00217966 1.46984L1.18239 4.16126L2.43665 2.68272L1.2869 0L0 1.46984H0.00217966Z" fill="#F7C926"/>
-<path id="bc_Vector_7" transform="translate(3.88439 5.96693)" d="M13.1654 0L1.54389 5.2718L0 6.78301L11.8785 1.46984L13.1654 0Z" fill="#F7C926"/>
-<path id="bc_Vector_8" transform="translate(0.00355409 4.49669)" d="M0.126314 5.69224C0.126314 5.69224 4.71222 7.57146 8.25943 5.91871C9.02592 5.42223 9.27196 4.9976 9.27196 4.9976L2.58258 4.29209C2.27772 3.08355 2.32342 1.81405 2.7132 0.631651C2.87651 0.137351 2.24285 -0.226301 1.8988 0.165656L0.746932 1.46783L0 3.66061L0.124134 5.69224H0.126314Z" fill="#F7C926"/>
-<path id="bc_Vector_9" transform="translate(-4.06383e-06 3.17478)" d="M9.02945 6.74429L3.60954 3.09258C3.49848 3.01637 3.35695 2.99894 3.23065 3.04249C2.84522 3.17314 1.99598 3.53896 1.21207 4.42957C0.153788 5.63157 0.132021 7.01431 0.132021 7.01431L0.00788699 4.98268C-0.0269536 4.40563 0.0536386 3.82641 0.249617 3.28202C0.611087 2.27165 1.25996 1.38756 2.1179 0.743011L2.88876 0.161613C3.20886 -0.0800938 3.65963 -0.047436 3.94271 0.237821L9.53896 5.86894L9.02945 6.74647V6.74429Z" fill="#F7C926"/>
-<path id="bc_Vector_10" transform="translate(5.82191 1.68737e-05)" d="M3.93292 9.44648L2.80061 3.01187C2.77666 2.87904 2.81803 2.74403 2.90949 2.64387C3.18604 2.34337 3.86545 1.71841 4.99776 1.36348C6.52639 0.884419 7.79804 1.42662 7.79804 1.42662L5.99068 0.485924C5.47678 0.218087 4.91501 0.0591332 4.33796 0.0155825C3.26662 -0.0649863 2.19742 0.168002 1.2589 0.688433L0.414043 1.15661C0.0634604 1.35041 -0.0911764 1.77503 0.0547184 2.14956L2.92475 9.55318L3.93292 9.4443V9.44648Z" fill="#F7C926"/>
-</g>
-</g>
-<g id="bc_gift_box_main" transform="translate(15)">
-<path id="bc_box_inside" transform="translate(2.80952 21.4967)" d="M0 3.90866L19.3974 0L40.8962 3.21621L23.9768 7.41668L0 3.9065V3.90866Z" fill="#860528"/>
-<g id="bc_main_coin" transform="translate(13.4096 12.672)">
-<path id="bc_Vector_11" d="M10.1255 0C4.5358 0 0 4.49444 0 10.0232C0 15.552 4.5358 20.0464 10.1255 20.0464C15.7153 20.0464 20.2511 15.552 20.2511 10.0232C20.2511 4.49444 15.7153 0 10.1255 0Z" fill="#F7C926"/>
-<path id="bc_Vector_12" transform="translate(1.6219 1.60291)" d="M8.50328 0C3.80852 0 0 3.77585 0 8.41836C0 13.0609 3.80852 16.8367 8.50328 16.8367C13.198 16.8367 17.0066 13.0609 17.0066 8.41836C17.0066 3.77585 13.198 0 8.50328 0Z" fill="#F7C926"/>
-<path id="bc_Vector_13" transform="translate(1.43554 1.4151)" d="M8.69052 17.2112C3.89777 17.2112 0 13.3505 0 8.60562C0 3.86077 3.89777 0 8.69052 0C13.4833 0 17.381 3.86077 17.381 8.60562C17.381 13.3505 13.4833 17.2112 8.69052 17.2112ZM8.69052 0.374543C4.10463 0.374543 0.37453 4.06764 0.37453 8.60562C0.37453 13.1436 4.10463 16.8367 8.69052 16.8367C13.2764 16.8367 17.0065 13.1436 17.0065 8.60562C17.0065 4.06764 13.2764 0.374543 8.69052 0.374543Z" fill="#FCE8A1"/>
-<path id="bc_Vector_14" transform="translate(6.03112 5.18886)" d="M4.09378 0L5.35894 2.56296L8.18755 2.97451L6.14064 4.96913L6.6241 7.78468L4.09378 6.45421L1.56345 7.78468L2.04691 4.96913L0 2.97451L2.82862 2.56296L4.09378 0Z" fill="white"/>
-</g>
-<g id="bc_box_front" transform="translate(2.8133 24.7067)">
-<path id="bc_box_side_1" transform="translate(-5.03197e-05 0.701141)" d="M2.80028 25.009L23.9485 29.9215L23.9615 3.50148L0 0L2.80028 25.0068V25.009Z" fill="#E32155"/>
-<path id="bc_box_side_2" transform="translate(23.9552 1.86617e-05)" d="M0 4.21352V30.6227L14.6678 25.0895L16.9173 0L0 4.21352Z" fill="#E84671"/>
-<path id="bc_Vector_15" transform="translate(29.8437 1.11038)" d="M0 27.2954L3.60383 25.9366L6.46296 0L2.74807 0.949402L0 27.2954Z" fill="#FF7A85"/>
-<path id="bc_Vector_16" transform="translate(6.71363 1.68269)" d="M2.72192 25.5708L0 0L4.5968 0.67721L6.48906 26.4462L2.71974 25.5708H2.72192Z" fill="#FF7A85"/>
-</g>
-<g id="bc_small_coin_8" opacity="0" transform="translate(36.5205 17.9561)">
-<path id="bc_Vector_17" transform="translate(0.166992 0.164062)" d="M5.08224 0.369476C5.06264 0.328103 5.03867 0.288903 5.01037 0.25624C4.98859 0.230109 4.96685 0.206153 4.94072 0.184377L4.83621 0.0776802L4.80787 0.0972839C4.26784 -0.166198 3.15294 0.112516 2.02715 0.848523C0.664018 1.73696 -0.209143 2.96291 0.0434506 3.61399L0.0042167 3.6423L0.156633 3.79255C0.156633 3.79255 0.171897 3.8078 0.17843 3.81434L0.182789 3.81868C0.221985 3.8557 0.265557 3.88618 0.313463 3.91014C0.846959 4.18886 1.97271 3.91014 3.11156 3.1676C4.49865 2.26175 5.38056 1.00749 5.08006 0.367296" fill="#F7C926"/>
-<path id="bc_Vector_18" d="M2.02877 0.85359C0.639507 1.75944 -0.240228 3.00936 0.0580945 3.65173C0.360772 4.2941 1.73045 4.07852 3.11754 3.17267C4.50028 2.26681 5.38654 1.01256 5.08822 0.370184C4.97063 0.124122 4.69189 0 4.31083 0C3.71854 0 2.87583 0.298319 2.02659 0.85359H2.02877Z" fill="#F7C926"/>
-<path id="bc_Vector_19" transform="translate(0.323242 0.23584)" d="M3.79486 0.101973C3.29185 0.101973 2.5515 0.376347 1.84162 0.842339C1.27111 1.21688 0.778965 1.66545 0.458867 2.10749C0.149657 2.53211 0.0342585 2.91099 0.143135 3.14616C0.193219 3.25722 0.293404 3.33344 0.434944 3.37481C0.515513 3.39877 0.606918 3.40965 0.709262 3.40965C1.21227 3.40965 1.95268 3.13527 2.66256 2.66928C3.23307 2.29474 3.72516 1.84617 4.04526 1.40413C4.35447 0.979514 4.46987 0.600633 4.36099 0.365459C4.31091 0.254405 4.21078 0.17818 4.06924 0.136807C3.98867 0.112854 3.89721 0.101973 3.79486 0.101973ZM0.711442 3.51416C0.59821 3.51416 0.495887 3.5011 0.406608 3.47497C0.234583 3.42489 0.112665 3.32908 0.0495162 3.18971C-0.0767808 2.91752 0.040806 2.5125 0.376146 2.04869C0.704954 1.59576 1.2036 1.13848 1.785 0.757412C2.67779 0.173833 3.5858 -0.109243 4.09752 0.0388288C4.26954 0.0889121 4.39152 0.184723 4.45466 0.324085C4.57878 0.596277 4.46337 1.0013 4.12803 1.46511C3.79923 1.91804 3.30058 2.37532 2.71918 2.75639C1.98535 3.23762 1.23841 3.51416 0.713622 3.51416" fill="#FCE8A1"/>
-</g>
-<g id="bc_small_coin_7" opacity="0" transform="translate(11 13)">
-<path id="bc_Vector_20" transform="translate(0 0.088589)" d="M0.0322816 0.20526C0.0436623 0.182499 0.0566687 0.161361 0.0729268 0.141852C0.0843074 0.127219 0.0973123 0.114215 0.111945 0.102834L0.170491 0.0426799L0.186765 0.0540617C0.485913 -0.0922608 1.10535 0.0621919 1.73128 0.471895C2.48728 0.96614 2.97336 1.64572 2.83354 2.00827L2.8547 2.02454L2.77015 2.10908C2.77015 2.10908 2.76201 2.1172 2.75713 2.12208H2.75388V2.12534C2.73274 2.14485 2.70836 2.1611 2.68073 2.17574C2.38483 2.33019 1.75888 2.17574 1.12645 1.76278C0.355814 1.25879 -0.133551 0.562939 0.0322816 0.206888" fill="#F7C926"/>
-<path id="bc_Vector_21" transform="translate(0.0896827)" d="M1.7301 0.47144C0.959466 -0.0309343 0.200224 -0.151236 0.0327663 0.204815C-0.134692 0.560867 0.356298 1.25671 1.12693 1.76071C1.89756 2.26309 2.65684 2.38339 2.8243 2.02734C2.99176 1.67129 2.50073 0.975439 1.7301 0.47144Z" fill="#F7C926"/>
-<path id="bc_Vector_22" transform="translate(0.266861 0.129785)" d="M0.225764 0.0195089C0.131467 0.0487734 0.0631883 0.102422 0.0274205 0.178835C-0.0424891 0.328409 0.0225606 0.554398 0.207902 0.811275C0.389993 1.06328 0.667975 1.31691 0.989885 1.52826C1.39959 1.79652 1.81256 1.94771 2.1052 1.94771C2.16699 1.94771 2.22552 1.93958 2.27592 1.9282C2.37022 1.89894 2.4385 1.84529 2.47427 1.76888C2.54418 1.6193 2.47913 1.39331 2.29378 1.13644C2.11169 0.884437 1.83367 0.630815 1.51176 0.419461C1.10206 0.151203 0.689127 0 0.396482 0C0.334701 0 0.276164 0.00812823 0.225764 0.0195089ZM1.02239 1.48111C0.705361 1.273 0.43223 1.02425 0.255017 0.778757C0.0826821 0.54139 0.019301 0.331663 0.07783 0.201598C0.107095 0.141444 0.162372 0.0959261 0.240411 0.0747906C0.285933 0.0617842 0.337949 0.0568992 0.393227 0.0568992C0.672865 0.0568992 1.08256 0.209728 1.47925 0.466605C1.79629 0.674709 2.06942 0.923458 2.24663 1.16895C2.41896 1.40632 2.48239 1.61605 2.42386 1.74611C2.39459 1.80627 2.33931 1.8518 2.26128 1.87293C2.21575 1.88594 2.16374 1.89081 2.10846 1.89081C1.82882 1.89081 1.41909 1.73798 1.02239 1.48111Z" fill="#FCE8A1"/>
-</g>
-<g id="bc_small_coin_1" opacity="0" transform="translate(2.01758 11.2632)">
-<path id="bc_Vector_23" transform="translate(0.150773 0.160937)" d="M4.78125 0.343111C4.78125 0.343111 4.73587 0.271492 4.70961 0.235676L4.64758 0.173594L4.54965 0.0756904L4.52342 0.0924206C4.01484 -0.158287 2.96898 0.109123 1.90646 0.796778C0.629042 1.63486 -0.199443 2.78811 0.0417135 3.39459L0.00586319 3.42085L0.149148 3.56411L0.165878 3.58084C0.201694 3.61665 0.247064 3.64291 0.290043 3.66918C0.789071 3.92705 1.85154 3.66917 2.92362 2.97196C4.2273 2.12433 5.05821 0.944805 4.77169 0.338331" fill="#F7C926"/>
-<path id="bc_Vector_24" d="M1.90461 0.797872C3.20829 -0.0497587 4.49288 -0.255079 4.7794 0.341844C5.06593 0.941155 4.23501 2.12782 2.93133 2.97545C1.62765 3.82308 0.343064 4.02843 0.0565407 3.4315C-0.229982 2.82503 0.600932 1.6455 1.90461 0.797872Z" fill="#F7C926"/>
-<path id="bc_Vector_25" transform="translate(0.306388 0.217797)" d="M1.66973 0.713918C1.12533 1.07207 0.652563 1.49946 0.349326 1.92924C0.0365379 2.36619 -0.0709129 2.75061 0.046084 3.00132C0.108164 3.13503 0.215582 3.22337 0.375558 3.26874C0.456739 3.295 0.554681 3.30456 0.662127 3.30456C1.15399 3.30456 1.85834 3.04669 2.54599 2.59064C3.09038 2.23249 3.56315 1.8051 3.86639 1.37531C4.17918 0.938365 4.28663 0.553949 4.16963 0.303242C4.10755 0.169531 4.00008 0.0811874 3.8401 0.0358212C3.75892 0.0095566 3.66104 0 3.55359 0C3.06173 0 2.35738 0.257868 1.66973 0.713918ZM0.401848 3.178C0.268137 3.14219 0.179813 3.061 0.124896 2.96311C0.0270011 2.74105 0.124901 2.39245 0.428138 1.98177C0.731375 1.57108 1.18741 1.14369 1.73181 0.795091C2.40036 0.358143 3.09756 0.0978744 3.57032 0.0978744C3.65866 0.0978744 3.74942 0.0979 3.82821 0.124165C3.96192 0.15998 4.05024 0.241138 4.10516 0.339034C4.20306 0.561089 4.10516 0.909689 3.80192 1.32037C3.49868 1.73105 3.04264 2.15847 2.49825 2.50708C1.82969 2.94402 1.1325 3.20426 0.659737 3.20426C0.571393 3.20426 0.480642 3.20427 0.401848 3.178Z" fill="#FCE8A1"/>
-</g>
-<g id="bc_small_coin_2" opacity="0" transform="translate(0 2.20361)">
-<path id="bc_Vector_26" transform="translate(0.0909745 0.0885613)" d="M2.77798 0.207561C2.77798 0.207561 2.75168 0.162192 2.74213 0.145478C2.74213 0.145478 2.71589 0.119237 2.70634 0.109686L2.65381 0.0476041H2.63708C2.3434 -0.0861067 1.73456 0.0643202 1.11137 0.46784C0.361638 0.959705 -0.111139 1.62826 0.0225717 1.98641L0.00584149 2.00311L0.087044 2.08428L0.0966041 2.09384C0.113318 2.11056 0.141924 2.12965 0.168188 2.14637C0.461874 2.29918 1.07794 2.14637 1.70352 1.73569C2.4628 1.23666 2.94512 0.556157 2.78276 0.200391" fill="#F7C926"/>
-<path id="bc_Vector_27" d="M1.10988 0.46564C1.86916 -0.0333872 2.6189 -0.150403 2.77887 0.207751C2.93885 0.556354 2.45653 1.24402 1.69963 1.74305C0.940343 2.24208 0.19061 2.35906 0.0306348 2.00091C-0.129341 1.64276 0.352978 0.964668 1.10988 0.46564Z" fill="#F7C926"/>
-<path id="bc_Vector_28" transform="translate(0.169925 0.128642)" d="M0.975356 0.417846C0.653018 0.623188 0.385603 0.873884 0.206526 1.1222C0.0274492 1.37291 -0.0441816 1.59497 0.0274492 1.74778C0.0632645 1.82896 0.125303 1.87194 0.223198 1.90059C0.275727 1.91731 0.330635 1.91732 0.392715 1.91732C0.679238 1.91732 1.08994 1.76449 1.49108 1.50662C1.81342 1.30128 2.08083 1.05058 2.25991 0.802261C2.43898 0.551553 2.51061 0.329499 2.43898 0.176687C2.40317 0.0955054 2.34107 0.0525164 2.24318 0.016701C2.19065 0.00715025 2.13574 0 2.07366 0C1.78714 0 1.37649 0.152805 0.975356 0.410676V0.420236V0.417846ZM0.235148 1.85524C0.153967 1.83853 0.101456 1.79316 0.0751913 1.73108C0.0226621 1.60692 0.0751913 1.39202 0.254268 1.16041C0.433345 0.919258 0.70075 0.66854 1.01354 0.463198C1.40751 0.212491 1.80864 0.0620823 2.08561 0.0620823C2.13814 0.0620823 2.19303 0.0620695 2.2384 0.0787833C2.31958 0.0954972 2.37215 0.140868 2.39841 0.202948C2.45094 0.327108 2.39841 0.542004 2.21933 0.77361C2.04026 1.01477 1.77285 1.26549 1.46006 1.47083C1.0661 1.72153 0.664907 1.87194 0.387935 1.87194C0.335406 1.87194 0.280514 1.87196 0.235148 1.85524Z" fill="#FCE8A1"/>
-</g>
-<g id="bc_small_coin_3" opacity="0" transform="translate(13.2217 2.20361)">
-<path id="bc_Vector_29" transform="translate(-1.89586e-05 0.114873)" d="M0.0427648 0.258599C0.0427648 0.258599 0.0690224 0.206078 0.095287 0.177426C0.095287 0.177426 0.121538 0.141618 0.140639 0.124904L0.212282 0.0532612L0.229012 0.0699914C0.603879 -0.118636 1.38941 0.0795329 2.17496 0.597662C3.13003 1.22324 3.73652 2.08042 3.55983 2.53408L3.58606 2.55081L3.47863 2.65824L3.4619 2.67494C3.43563 2.70121 3.4094 2.72031 3.37358 2.73703C2.99872 2.93282 2.21318 2.73704 1.41808 2.21891C0.443899 1.58618 -0.172128 0.709878 0.0427648 0.263379" fill="#F7C926"/>
-<path id="bc_Vector_30" transform="translate(0.119617 -5.95845e-06)" d="M2.17406 0.595089C1.19988 -0.037649 0.24482 -0.190472 0.0394785 0.256027C-0.165863 0.702525 0.450164 1.57644 1.41479 2.21156C2.38897 2.8443 3.34403 2.99709 3.54937 2.5506C3.76427 2.1041 3.13869 1.23022 2.17406 0.595089Z" fill="#F7C926"/>
-<path id="bc_Vector_31" transform="translate(0.337438 0.158551)" d="M0.284555 0.0357921C0.167559 0.0716074 0.0792023 0.133704 0.0338361 0.231599C-0.0545085 0.420227 0.0338198 0.704352 0.255875 1.02669C0.487481 1.34903 0.83611 1.65944 1.23724 1.92924C1.75537 2.2683 2.27353 2.45692 2.63885 2.45692C2.72003 2.45692 2.79163 2.44737 2.85371 2.43065C2.97071 2.39484 3.05907 2.32321 3.10443 2.22532C3.19278 2.03669 3.10439 1.75256 2.88234 1.43023C2.65073 1.11744 2.30216 0.79748 1.90103 0.527671C1.3829 0.188618 0.864741 0 0.499424 0C0.418243 0 0.346635 0.00954727 0.284555 0.0262611V0.0357921ZM1.29454 1.87433C0.893412 1.61646 0.554351 1.29411 0.329908 0.990869C0.115015 0.687632 0.0362378 0.427396 0.107869 0.26742C0.143684 0.19579 0.215282 0.14325 0.313177 0.107434C0.365707 0.0907206 0.437354 0.0907335 0.508985 0.0907335C0.867138 0.0907335 1.37571 0.286506 1.87474 0.608844C2.27587 0.866715 2.61493 1.18907 2.83937 1.49231C3.05427 1.79554 3.13304 2.05578 3.06141 2.21576C3.0256 2.29694 2.954 2.34948 2.8561 2.37574C2.80358 2.39246 2.73193 2.39244 2.6603 2.39244C2.30214 2.39244 1.79357 2.19667 1.29454 1.87433Z" fill="#FCE8A1"/>
-</g>
-<g id="bc_small_coin_4" opacity="0" transform="translate(28.6475 5.50928)">
-<path id="bc_Vector_32" transform="translate(0.150556 0.148614)" d="M4.7813 0.343111C4.7813 0.343111 4.73593 0.271492 4.70966 0.235676L4.64758 0.173594L4.5497 0.0756904L4.52341 0.0924206C4.01484 -0.158287 2.96904 0.109123 1.90651 0.796778C0.629098 1.63486 -0.199446 2.78811 0.0417113 3.39459L0.00591928 3.42085L0.149146 3.56411L0.165876 3.58084C0.201691 3.61665 0.247062 3.64291 0.290041 3.66918C0.789068 3.92705 1.8516 3.66917 2.92367 2.97196C4.22735 2.12433 5.05827 0.944805 4.77174 0.338331" fill="#F7C926"/>
-<path id="bc_Vector_33" d="M1.90461 0.795091C0.600932 1.64272 -0.229982 2.82225 0.0565407 3.42872C0.343064 4.0352 1.62765 3.82986 2.93133 2.98223C4.23501 2.13459 5.06593 0.955068 4.7794 0.348594C4.67196 0.116988 4.40458 0 4.04642 0C3.49248 0 2.69733 0.276971 1.90461 0.804651V0.795091Z" fill="#F7C926"/>
-<path id="bc_Vector_34" transform="translate(0.298975 0.215627)" d="M3.57128 0.0968144C3.09851 0.0968144 2.40126 0.354696 1.73271 0.794031C1.19786 1.14263 0.732272 1.57002 0.429035 1.98071C0.142512 2.38184 0.0279075 2.73998 0.135354 2.95488C0.18072 3.06232 0.278594 3.13396 0.412305 3.16977C0.483936 3.18649 0.572299 3.20559 0.670194 3.20559C1.14296 3.20559 1.84015 2.94771 2.50871 2.50838C3.04355 2.15977 3.5092 1.73238 3.81243 1.3217C4.09896 0.920569 4.21356 0.562426 4.10612 0.347534C4.06075 0.240088 3.96282 0.168451 3.82911 0.132636C3.75748 0.115922 3.66917 0.0968144 3.57128 0.0968144ZM0.670194 3.3035C0.562748 3.3035 0.464865 3.29394 0.383683 3.26768C0.223708 3.22231 0.106729 3.13397 0.0446493 3.00026C-0.0723476 2.74239 0.044654 2.36752 0.347891 1.92818C0.660679 1.50079 1.12384 1.07101 1.66823 0.712858C2.50631 0.158913 3.36352 -0.0989787 3.83867 0.0347321C3.99864 0.0800983 4.11562 0.168442 4.1777 0.302152C4.2947 0.560023 4.1777 0.934889 3.87446 1.37422C3.56167 1.80162 3.09851 2.23143 2.55412 2.58958C1.86646 3.04563 1.16206 3.3035 0.670194 3.3035Z" fill="#FCE8A1"/>
-</g>
-<g id="bc_small_coin_5" opacity="0" transform="translate(39.665)">
-<path id="bc_Vector_35" transform="translate(0.0933798 0.0861631)" d="M2.77798 0.20759C2.77798 0.20759 2.75174 0.162221 2.74219 0.145508C2.74219 0.145508 2.71589 0.119237 2.70634 0.109686L2.65381 0.0476041H2.63708C2.3434 -0.0861067 1.73456 0.0643202 1.11137 0.46784C0.361638 0.959705 -0.111139 1.62828 0.0225717 1.98644L0.00589978 2.00314L0.087044 2.08431L0.0966041 2.09387C0.113318 2.11059 0.141982 2.12968 0.168247 2.14639C0.461933 2.29921 1.07794 2.1464 1.70352 1.73572C2.4628 1.23669 2.94512 0.556186 2.78276 0.20042" fill="#F7C926"/>
-<path id="bc_Vector_36" d="M1.11069 0.463198C0.351401 0.962226 -0.130918 1.64273 0.0314453 1.9985C0.200971 2.3471 0.950714 2.23011 1.71 1.74064C2.46929 1.24161 2.95155 0.561104 2.78918 0.205338C2.7271 0.0716273 2.57434 0 2.36184 0C2.0395 0 1.57629 0.159961 1.11308 0.463198H1.11069Z" fill="#F7C926"/>
-<path id="bc_Vector_37" transform="translate(0.174684 0.139408)" d="M2.08083 0.0468778C1.80386 0.0468778 1.40273 0.199674 1.00876 0.447994C0.69597 0.653335 0.428565 0.894503 0.249488 1.14521C0.0799621 1.37682 0.0178914 1.58216 0.0799714 1.71587C0.106236 1.77795 0.161134 1.82332 0.239928 1.84004C0.285294 1.84959 0.337856 1.85674 0.392773 1.85674C0.669745 1.85674 1.07088 1.70394 1.46484 1.45562C1.77763 1.25028 2.04504 0.999562 2.22411 0.758405C2.39364 0.526799 2.45571 0.321454 2.39363 0.187743C2.36737 0.125664 2.31247 0.0802927 2.23367 0.0635788C2.18831 0.0540281 2.13575 0.0468778 2.08083 0.0468778ZM0.392773 1.91404C0.330693 1.91404 0.275785 1.91405 0.223256 1.89734C0.125361 1.87107 0.0632645 1.81615 0.0274492 1.74452C-0.0441816 1.59171 0.0274492 1.36966 0.206526 1.11895C0.385603 0.868242 0.662568 0.619904 0.975356 0.414563C1.46722 0.0922242 1.95671 -0.0581771 2.24323 0.0206167C2.34113 0.0468813 2.40317 0.101773 2.43898 0.173403C2.51061 0.326216 2.43898 0.548299 2.25991 0.799007C2.08083 1.04971 1.80386 1.29802 1.49108 1.50336C1.08994 1.77079 0.679296 1.91404 0.392773 1.91404Z" fill="#FCE8A1"/>
-</g>
-</g>
-</g>
-</svg></div><div class="tile mine coin81" aria-hidden="true"><em>mine</em><svg viewBox="0 0 81 81" fill="none" xmlns="http://www.w3.org/2000/svg">
 <style>
 @keyframes c_kf_shadow_transform_0 {
   0% { animation-timing-function: cubic-bezier(0.34, 1.3, 0.64, 1); transform: translateX(8px) translateY(62.909px) translate(30px, 5px) scaleX(0.85) translate(-30px, -5px); }
@@ -4457,6 +4225,452 @@ body{font-size:14px}
 }
 #c_box-front { transform-origin: 0 0; animation: c_kf_box-front_transform_0 2s linear infinite; }
 </style>
+<style>
+
+@keyframes bt_kf_Vector_opacity_0 { 0% { animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1); opacity: 0; } 40.05% { animation-timing-function: linear; opacity: 0.2; } 100% { opacity: 0.2; } }
+#bt_Vector { animation: bt_kf_Vector_opacity_0 2s linear infinite; }
+@keyframes bt_kf_circle_transform_0 {
+  0% { animation-timing-function: cubic-bezier(0.4, 1.75, 0.3, 1); transform: translateX(7.95px) translateY(5.964px) translate(24.5px, 24.5px) scaleX(0) scaleY(0) translate(-24.5px, -24.5px); }
+  40.05% { transform: translateX(7.95px) translateY(5.964px) translate(24.5px, 24.5px) scaleX(1) scaleY(1) translate(-24.5px, -24.5px); }
+  100% { transform: translateX(7.95px) translateY(5.964px) translate(24.5px, 24.5px) scaleX(1) scaleY(1) translate(-24.5px, -24.5px); }
+}
+#bt_circle { transform-origin: 0 0; animation: bt_kf_circle_transform_0 2s linear infinite; }
+@keyframes bt_kf_Check_path-trim_0 { 0% { stroke-dasharray: 0 1; visibility: hidden; } 19.95% { animation-timing-function: cubic-bezier(0.45, 1.45, 0.8, 1); stroke-dasharray: 0 1; visibility: hidden; } 50.05% { stroke-dasharray: 1 1; visibility: visible; } 100% { stroke-dasharray: 1 1; visibility: visible; } }
+#bt_Check { stroke-dashoffset: 0; animation: bt_kf_Check_path-trim_0 2s linear infinite; }
+</style>
+<style>
+@keyframes t_kf_Vector_opacity_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    opacity: 0;
+  }
+  40.05% {
+    animation-timing-function: linear;
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 0.2;
+  }
+}
+#t_Vector {
+  animation: t_kf_Vector_opacity_0 2s linear infinite;
+}
+@keyframes t_kf_circle_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.4, 1.75, 0.3, 1);
+    transform: translateX(6.95px) translateY(4.964px) translate(24.5px, 24.5px) scaleX(0) scaleY(0) translate(-24.5px, -24.5px);
+  }
+  40.05% {
+    transform: translateX(6.95px) translateY(4.964px) translate(24.5px, 24.5px) scaleX(1) scaleY(1) translate(-24.5px, -24.5px);
+  }
+  100% {
+    transform: translateX(6.95px) translateY(4.964px) translate(24.5px, 24.5px) scaleX(1) scaleY(1) translate(-24.5px, -24.5px);
+  }
+}
+#t_circle {
+  transform-origin: 0 0;
+  animation: t_kf_circle_transform_0 2s linear infinite;
+}
+@keyframes t_kf_Check_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.4, 1.75, 0.3, 1);
+    transform: translateX(16px) translateY(19px) translate(15.3px, 10.941px) scaleX(0) scaleY(0) translate(-15.3px, -10.941px);
+  }
+  40.05% {
+    transform: translateX(16px) translateY(19px) translate(15.3px, 10.941px) scaleX(1) scaleY(1) translate(-15.3px, -10.941px);
+  }
+  100% {
+    transform: translateX(16px) translateY(19px) translate(15.3px, 10.941px) scaleX(1) scaleY(1) translate(-15.3px, -10.941px);
+  }
+}
+@keyframes t_kf_Check_path-trim_0 {
+  0% {
+    stroke-dasharray: 0 1;
+    visibility: hidden;
+  }
+  19.95% {
+    animation-timing-function: cubic-bezier(0.45, 1.45, 0.8, 1);
+    stroke-dasharray: 0 1;
+    visibility: hidden;
+  }
+  50.05% {
+    stroke-dasharray: 1 1;
+    visibility: visible;
+  }
+  100% {
+    stroke-dasharray: 1 1;
+    visibility: visible;
+  }
+}
+#t_Check {
+  transform-origin: 0 0;
+  stroke-dashoffset: 0;
+  animation:
+    t_kf_Check_transform_0 2s linear infinite,
+    t_kf_Check_path-trim_0 2s linear infinite;
+}
+</style>
+<style id="portfolio-skin">
+/* portfolio skin: Hannah's system (Poppins, Libre Baskerville, violet #4b4bc8, pink #ef8c92, off-white) */
+:root{--bg:#fcfcfd;--ink:#14181c;--body:#3f454b;--muted:#666e75;--faint:#9aa1a7;--line:#ececf2;--box:#f6f6fd;--rose:#fdf0f1;--iris:#4b4bc8;--iris-soft:#ececf7;--rose-strong:#ef8c92;--sans:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Libre Baskerville",Georgia,serif}
+html,body{background:var(--bg)!important}
+body{font-family:var(--sans)!important;font-size:16px;line-height:1.7;color:var(--ink)}
+@media (hover:hover) and (pointer:fine){body,a,button{cursor:url(brand/cur-32.png) 16 16,auto;cursor:image-set(url(brand/cur-32.png) 1x,url(brand/cur-64.png) 2x) 16 16,auto}}
+a{transition:color .25s}
+/* header (same as portfolio) */
+.pf-h{max-width:1440px;margin:0 auto;box-sizing:border-box;padding:32px 80px;display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:center;font-family:var(--sans)}
+.pf-logo{display:flex;align-items:center;gap:8px;justify-self:start;text-decoration:none;color:var(--ink)}
+.pf-logo img{width:56px;height:56px;display:block}
+.pf-logo span{writing-mode:vertical-rl;font-family:"Noto Serif TC",serif;font-weight:900;font-size:21px;line-height:1;letter-spacing:.02em}
+.pf-nav{display:grid;grid-template-columns:repeat(3,88px);justify-items:center;font-size:15px;position:relative}
+.pf-nav a{color:var(--muted);text-decoration:none;padding:8px 2px}.pf-nav a:hover,.pf-nav a[aria-current]{color:var(--ink)}
+.pf-nav::after{content:'';position:absolute;bottom:-2px;left:26px;width:36px;height:2px;border-radius:2px;background:var(--iris)}
+.pf-ics{display:flex;justify-content:flex-end;align-items:center;gap:20px}
+.ic{color:var(--ink);display:inline-flex;padding:6px}.ic:hover{color:var(--iris)}
+/* type: Baskerville headings */
+.head h1{font-family:var(--serif)!important;font-weight:700!important;font-size:clamp(34px,4.4vw,50px)!important;line-height:1.14!important;letter-spacing:-.045em!important}
+.sec h2,.ov h2,.thanks h2,.big-learn h2{font-family:var(--serif)!important;font-weight:700!important;letter-spacing:-.04em!important;line-height:1.24!important}
+.sec h2,.ov h2,.thanks h2{font-size:30px!important}
+.sub h3,.card h3{font-family:var(--sans);font-weight:500;letter-spacing:-.01em}
+.big-learn p{font-family:var(--serif)!important;letter-spacing:-.03em}
+.big-learn em{font-style:italic!important;font-weight:400!important;background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;color:#ef8c92!important}
+.rec blockquote{font-family:var(--serif)!important;font-size:19px!important;line-height:1.6!important;letter-spacing:-.02em!important}
+/* labels: Poppins instead of mono */
+.lab,.meta dt,.card .n,.chg dt,.bl-k,.vs-mid,.icon .tile em,.leg,.chips em,.new,.moves .i,.moves .s small,.private,.flow span,.to em,.laptop .tag,.wsfig .blurbox span,.strips.sheet .itag,.ksteps li span,.pname,.spec dt,.dur span,.tok .v,.eases b,.strip.ai span,.moves button .s::after{font-family:var(--sans)!important;letter-spacing:0!important}
+.lab{font-size:13px!important;font-weight:500;color:var(--iris)!important}
+.meta dt{font-size:13px;color:var(--muted)}
+.card .n,.ksteps li span{color:var(--iris)!important;font-weight:500}
+.client i{background:var(--iris)!important;box-shadow:12px 0 0 #ef8c92!important}
+/* flat panels instead of gradient washes */
+.cover{background:var(--box)!important}
+.ov{background:var(--box)!important}
+.hmw,.rec,.reframe,.vs-b,.mapcol:first-child,.ksteps li.kdes{background:var(--rose)!important}
+.thanks,.intent,.demo.ai{background:var(--box)!important}
+.demo.vit{background:#faf8f4!important}
+.made a:nth-child(3) .g{background:var(--iris-soft)!important}
+.big-learn{background:#1d1d3a!important}
+.rec .qm,.rec::before{color:#f6c3c7!important}
+.hmw .lab,.vs-b .lab,.rec .rl,.rf-l .lab,.mapcol:first-child .lab{color:#c2545d!important}
+.toc a.on::before{background:var(--iris)!important}
+.vs-mid{color:var(--iris)!important;box-shadow:0 0 0 1px var(--line)!important}
+.made a:hover,.outs div:hover,.learn div:hover{background:#ededfa!important}
+.credit a:hover{color:var(--iris)}
+/* back link + footer (same as portfolio) */
+.pf-next{max-width:900px;margin:96px auto 0;padding:0 24px}
+.pf-back{font-size:15px;color:var(--ink);text-decoration:none;display:inline-flex;gap:8px}.pf-back span{color:var(--iris);transition:transform .3s}.pf-back:hover{color:var(--iris)}.pf-back:hover span{transform:translateX(-3px)}
+.pf-f{background:#f6f6fd;padding:0 80px 40px;margin-top:96px;font-family:var(--sans)}
+.pf-fi{max-width:1280px;margin:0 auto;border-top:1px solid #e3e3f1;padding-top:96px}
+.pf-fg{display:flex;justify-content:space-between;gap:48px;align-items:flex-start;flex-wrap:wrap}
+.pf-f h2{margin:0 0 28px;font-family:var(--serif);font-weight:700;font-size:52px;line-height:1.1;letter-spacing:-.05em;color:var(--iris)}
+.pf-f h2 em{font-style:italic;font-weight:400;letter-spacing:-.02em}
+.pf-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.pf-em{font-size:26px;color:var(--ink);text-decoration:none;letter-spacing:-.01em;background:linear-gradient(var(--iris),var(--iris)) 0 100%/100% 2px no-repeat;padding-bottom:4px}.pf-em:hover{color:var(--iris)}
+.cpb{border:0;background:none;padding:6px;color:var(--muted);display:inline-grid;border-radius:8px}.cpb:hover{color:var(--iris);background:#ececf7}
+.cpb>span{grid-area:1/1;transition:opacity .2s,transform .2s}.cpb .c2{opacity:0;transform:scale(.6);color:var(--iris)}.cpb.done .c1{opacity:0;transform:scale(.6)}.cpb.done .c2{opacity:1;transform:none}
+.pf-div{width:1px;height:24px;background:#dcdcea;margin:0 10px}
+.pf-col{display:flex;flex-direction:column;gap:14px;font-size:17px;min-width:120px}
+.pf-col p{margin:0 0 4px;font-size:13px;color:var(--muted)}
+.pf-col a{color:var(--ink);text-decoration:none;width:max-content}.pf-col a:hover{color:var(--iris)}
+.pf-col .ar{display:inline-block;color:var(--iris);transition:transform .3s}.pf-col a:hover .ar{transform:translate(2px,-2px)}
+.pf-bot{display:flex;justify-content:space-between;gap:24px;margin-top:96px;font-size:13px;color:var(--muted)}.pf-bot p{margin:0}
+@media (max-width:820px){.pf-h{padding:20px 24px;grid-template-columns:auto 1fr}.pf-ics{display:none}.pf-nav{justify-self:end;grid-template-columns:repeat(3,64px)}.pf-nav::after{left:14px}.pf-f{padding:0 24px 32px}.pf-f h2{font-size:40px}.pf-em{font-size:20px}}
+footer.pf-f{max-width:none!important;width:auto!important;margin:96px 0 0!important;border-top:0!important;display:block!important;padding:0 80px 40px!important;font-size:inherit!important;color:var(--ink)!important}
+.pf-next{max-width:948px!important;padding:0 24px!important}
+.rf-r .new2{background:var(--iris)!important;box-shadow:0 10px 20px -10px rgba(75,75,200,.6)!important}
+.rf-r .ar{color:var(--iris)!important}
+@media (max-width:820px){footer.pf-f{padding:0 24px 32px!important}}
+.pf-next{max-width:808px!important}
+.toc.pf-hide{opacity:0!important;pointer-events:none!important}
+.toc{transition:opacity .4s ease,transform .4s ease!important}
+.toc.pf-pre{opacity:0!important;pointer-events:none!important;transform:translate(-8px,-50%)!important}
+
+
+/* trimmed: hide extras (kept in DOM so scripts still find them) */
+.owned,.made,.ins small,.reframe,.dials,.dialnote,.legend,.set,.set+.cap,.eqline,.bl-row,.rec .qm{display:none!important}
+.sec h2,.ov h2,.thanks h2{font-size:40px!important;letter-spacing:-.05em!important}
+.ov h2{margin-bottom:14px}
+.sub h3,.ihead h3{font-family:var(--serif)!important;font-weight:700!important;font-size:26px!important;letter-spacing:-.04em!important}
+.head h1{font-size:clamp(40px,5vw,60px)!important;letter-spacing:-.05em!important}
+.pf-h2{font-family:var(--serif);font-weight:700;font-size:40px;letter-spacing:-.05em;line-height:1.2;margin:88px 0 20px}
+.pf-top-back{display:inline-flex;gap:8px;align-items:center;font-size:15px;color:var(--muted);text-decoration:none;margin:0 0 16px}
+.pf-top-back span{color:var(--iris);transition:transform .3s}.pf-top-back:hover{color:var(--ink)}.pf-top-back:hover span{transform:translateX(-3px)}
+</style>
+<style id="thanks-fix">.wide.thanks-w{max-width:808px!important;margin-left:auto!important;margin-right:auto!important;padding:0 24px!important;box-sizing:border-box}.thanks{padding:0!important;background:none!important;border-radius:0!important;margin-top:88px!important}.thanks .bento{gap:8px;margin-top:20px}.thanks .bento figure{border-radius:12px}.thanks .bento .b1,.thanks .bento .b3,.thanks .bento .b4{aspect-ratio:16/10!important}.thanks .bento figcaption{font-size:11.5px;padding:3px 9px;left:8px;bottom:8px}</style>
+<script>(function(){
+var H=document.documentElement;
+function rank(u){try{u=new URL(u,location.href)}catch(e){return null}
+if(u.origin!==location.origin)return null;var p=u.pathname;
+if(p==="/"||p==="/index.html")return 0;if(/^\/(delight|motimates)\//.test(p))return .5;
+if(/^\/craft\//.test(p))return 1;if(/^\/about\//.test(p))return 2;return null}
+function tab(r){return r===null?null:Math.floor(r)}
+function from(){var a=window.navigation&&navigation.activation;
+if(a){if(a.from&&a.from.url)return a.from.url;if(a.navigationType)return null}
+return document.referrer||null}
+function apply(){var f=from(),rf=f?rank(f):null,rt=rank(location.href);
+if(rf===null||rt===null){H.removeAttribute("data-hc-from");return false}
+H.classList.add("hc-nav");H.setAttribute("data-dir",rt<rf?"back":"fwd");
+var tf=tab(rf),tt=tab(rt);if(tf!==tt){H.setAttribute("data-hc-from","");H.style.setProperty("--hc-from",tf)}else H.removeAttribute("data-hc-from");
+return true}
+apply();
+function offTop(){var h=document.querySelector("[data-site-header]");if(h)h.style.viewTransitionName=h.getBoundingClientRect().bottom<=0?"none":""}
+addEventListener("pagereveal",function(e){if(!e.viewTransition)return;if(!apply()){e.viewTransition.skipTransition();return}offTop();
+e.viewTransition.finished.then(function(){var h=document.querySelector("[data-site-header]");if(h)h.style.viewTransitionName=""})});
+addEventListener("pageswap",function(e){if(e.viewTransition)offTop()});
+})();</script>
+<style id="hc-vt">
+@view-transition{navigation:auto}
+[data-site-header]{view-transition-name:hc-header}
+::view-transition-group(hc-header),::view-transition-new(hc-header){animation:none}
+::view-transition-old(hc-header){display:none}
+::view-transition-old(hc-header):only-child{display:block;animation:hc-fade .18s cubic-bezier(.4,0,1,1) reverse both}
+::view-transition-new(hc-header):only-child{animation:hc-fade .23s .07s cubic-bezier(.2,.8,.2,1) both}
+@keyframes hc-fade{from{opacity:0}}
+::view-transition-old(root){animation:hc-out .18s cubic-bezier(.4,0,1,1) both}
+::view-transition-new(root){animation:hc-in .23s .07s cubic-bezier(.2,.8,.2,1) both}
+html[data-dir=back]::view-transition-old(root){animation-name:hc-out-back}
+html[data-dir=back]::view-transition-new(root){animation-name:hc-in-back}
+@keyframes hc-out{to{opacity:0;transform:translateX(-32px)}}
+@keyframes hc-in{from{opacity:0;transform:translateX(32px)}}
+@keyframes hc-out-back{to{opacity:0;transform:translateX(32px)}}
+@keyframes hc-in-back{from{opacity:0;transform:translateX(-32px)}}
+html.hc-nav .in:not(.qiao),html.hc-nav .ink,html.hc-nav .fi{animation:none!important}
+html.hc-nav .qiao{animation-name:none,drift!important}
+html[data-hc-from] .nav{--from:var(--hc-from)!important}
+html:not([data-hc-from]) .nav::after{animation:none!important}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+</style>
+</head>
+<body>
+
+<header data-site-header class="pf-h">
+<a class="pf-logo" href="/" aria-label="Hannah Cheng 巧兒, home"><img src="brand/logo.svg" alt="" width="56" height="56"><span aria-hidden="true">巧兒</span></a>
+<nav class="pf-nav" aria-label="Site"><a href="/" aria-current="page">work</a><a href="/craft/">craft</a><a href="/about/">about</a></nav>
+<div class="pf-ics"><a href="https://www.linkedin.com/in/hannah-cheng-hau-yi" aria-label="LinkedIn" class="ic" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a><a href="https://github.com/hhycheng" aria-label="GitHub" class="ic" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a><a href="mailto:hhycheng@stanford.edu" aria-label="Email" class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <a href="#overview">overview</a><a href="#problem">problem</a><a href="#workshop">workshop</a><a href="#decisions">key decisions</a><a href="#solution">solution</a><a href="#tokens">tokens</a><a href="#prototypes">prototypes</a><a href="#skill">the skill</a><a href="#outcome">outcome</a><a href="#thanks">thank you</a>
+</nav>
+
+<div class="wide cover-w">
+  <a class="pf-top-back" href="/"><span aria-hidden="true">←</span> work</a>
+  <div class="cover" role="img" aria-label="AIA Design logo animation">
+    <div id="logo"></div>
+  </div>
+  <p class="credit">Logo animation from <a href="https://design.aia.com/" target="_blank" rel="noopener">AIA Design</a>, the home of the Qi design system</p>
+</div>
+
+<div class="col">
+  <div class="head">
+    <div class="client"><i aria-hidden="true"></i>AIA Group</div>
+    <h1>Delight Motion at AIA</h1>
+  </div>
+  <dl class="meta">
+    <div><dt>timeline</dt><dd>jun to aug 2026</dd></div>
+    <div><dt>role</dt><dd>ux &amp; design engineering intern</dd></div>
+    <div><dt>team</dt><dd>ux team · aia group hq, hong kong</dd></div>
+    <div><dt>skills</dt><dd>motion design · design systems · engineering · figma make · figma motion</dd></div>
+  </dl>
+
+</div>
+<div class="wide">
+  <section class="ov" id="overview">
+    <h2>overview</h2>
+    <p>Qi, AIA's design system, serves 18 business units across Asia and Oceania. I defined what delight should mean for an insurance company, then built the framework, tokens and tooling to make it repeatable. The bigger goal: making the design workflow AI-native, with AI tools built into how designers ideate, prototype and hand off.</p>
+  <div class="owned"><span class="lab">what i owned</span><span>Workshop research</span><span>Delight framework</span><span>Motion principles</span><span>Token mapping</span><span>Coded prototypes</span><span>AI skill</span><span>Handover</span></div>
+  <div class="made">
+    <a href="#decisions"><span class="g" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M2 4 Q9 22 16 4" fill="none" stroke="#18181a" stroke-width="1.6" stroke-linecap="round"/></svg></span><b>The Delight Curve</b><span>How loud motion gets at each stage of a journey</span><i class="go" aria-hidden="true">→</i></a>
+    <a href="#tokens"><span class="g" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18"><rect x="2" y="4" width="14" height="2.4" rx="1.2" fill="#18181a"/><rect x="2" y="8" width="9" height="2.4" rx="1.2" fill="#18181a" opacity=".55"/><rect x="2" y="12" width="5" height="2.4" rx="1.2" fill="#d31145"/></svg></span><b>Motion tokens</b><span>Duration and easing tokens added to Qi</span><i class="go" aria-hidden="true">→</i></a>
+    <a href="#skill"><span class="g" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 1.5 L10.6 7.4 L16.5 9 L10.6 10.6 L9 16.5 L7.4 10.6 L1.5 9 L7.4 7.4Z" fill="#18181a"/></svg></span><b>The delight skill</b><span>An AI tool that turns static screens into an on-spec prototype</span><i class="go" aria-hidden="true">→</i></a>
+  </div>
+  </section>
+</div>
+
+<div class="col">
+  <section class="sec" id="problem">
+    <h2>the problem</h2>
+    <div class="vs">
+      <div class="vs-a"><span class="lab">what the industry said</span><img src="img/awards.png" alt="Red Dot winner 2025, designed with AIA Qi Design System, and iF Design Award 2026"><p>Red Dot 2025 and iF 2026, for products built on Qi.</p></div>
+      <div class="vs-mid" aria-hidden="true">vs</div>
+      <div class="vs-b"><span class="lab">what stakeholders said</span><div class="said"><span>"Too functional."</span><span>"Only white and grey..."</span><span>"Clean but not engaging."</span><span>"太普通"</span><span>"Our journey is not engaging..."</span></div></div>
+    </div>
+    <p>Delight was already a Qi principle, but nobody had defined it, so every market read it differently or skipped it. And insurance is a hard place for delight: people open the app when something has gone wrong.</p>
+    <div class="hmw"><div class="lab">how might we</div><p>Make AIA's products feel great to use without making them feel any less trustworthy, the same way across 18 markets?</p></div>
+  </section>
+
+  <section class="sec" id="workshop">
+    <h2>workshop</h2>
+    <p>I ran a FigJam workshop with about 15 designers and front-end developers from the UX team and several BUs, on the AIA Assistant claim journey. Everyone worked through four steps: choose a moment, name the emotion, pick an expression mode (motion, haptics, copy and so on), then come up with the idea. Then they voted on the step that made them stall the most, and told me what they wished they'd had.</p>
+  </section>
+</div>
+<div class="wide">
+  <figure class="wsfig"><div class="blurbox"><img src="img/workshop.png" alt="FigJam workshop board with journeys, sticky notes and designer feedback, blurred"><span>internal work</span></div><figcaption>The workshop board: one journey per person, plus their feedback.</figcaption></figure>
+  <div class="ins">
+    <div class="in">
+      <div class="sticky y"><span>"Difficult to know where is most appropriate to add delight."</span></div>
+      <b>Nobody knew where delight belongs</b>
+      <p>Some worried it would backfire at the wrong moment.</p>
+      <div class="to"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 7 Q14 30 24 7" fill="none" stroke="#d31145" stroke-width="2.4" stroke-linecap="round"/></svg><span><em>So I built</em><a href="#curve">The Delight Curve</a></span><i class="go" aria-hidden="true">↓</i></div>
+      <small>Every market shares the same journeys, so one curve works stage by stage.</small>
+    </div>
+    <div class="in">
+      <div class="sticky p"><span>"Too many ideas on creating emotion, but don't know which is the most suitable one."</span></div>
+      <b>One moment, a dozen versions</b>
+      <p>The same element got delighted in completely different ways.</p>
+      <div class="to"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="4" y="6" width="20" height="4" rx="2" fill="#4b4bc8"/><rect x="4" y="12" width="13" height="4" rx="2" fill="#a9a9ec"/><rect x="4" y="18" width="7" height="4" rx="2" fill="#d31145"/></svg><span><em>So I built</em><a href="#tokens">Mapped tokens</a></span><i class="go" aria-hidden="true">↓</i></div>
+      <small>A shared language between design and dev, not hand-picked values.</small>
+    </div>
+    <div class="in">
+      <div class="sticky b"><span>"No skills to create motion."</span><span class="s2">"1 prompt, a result that looks really good."</span></div>
+      <b>Ideation was the hardest step</b>
+      <p>People wanted inspiration, and a fast way to see it move.</p>
+      <div class="to"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3 L16.4 11.6 L25 14 L16.4 16.4 L14 25 L11.6 16.4 L3 14 L11.6 11.6Z" fill="#4b4bc8"/></svg><span><em>So I built</em><a href="#skill">The delight skill</a></span><i class="go" aria-hidden="true">↓</i></div>
+      <small>It generates ideas and a scaffolded prototype. Designers keep the final call.</small>
+    </div>
+  </div>
+  <div class="reframe">
+    <div class="rf-l"><span class="lab">the reframe</span><p>Built for the BU designer who has to use it, so they can apply the standard to their own journeys in minutes, without booking the central team.</p></div>
+    <div class="rf-r" aria-label="From passive documentation to an applied tool"><span class="old">passive documentation</span><span class="ar">→</span><span class="new2">applied tool</span></div>
+  </div>
+</div>
+<div class="col">
+  <section class="sec" id="decisions">
+    <h2>key decisions</h2>
+  </section>
+</div>
+<div class="wide">
+  <div class="dec">
+    <div class="card"><span class="n">01</span><h3>Define delight as trust, not celebration</h3><p>After studying Apple, Duolingo, Revolut and Phantom, I landed on this: for AIA, delight is polish you feel as reassurance. No confetti on a claim.</p></div>
+    <div class="card"><span class="n">02</span><h3>Focus on motion, the one lever that scales</h3><p>Of motion, illustration, copy and bigger product moments, motion is the only one that plays out over time, and it lifts journeys that already exist.</p></div>
+    <div class="card span stack" id="curve">
+      <div><span class="n">03</span><h3 style="margin-top:8px">The Delight Curve</h3><p style="margin-top:8px;max-width:60ch">Loud when you arrive and when you finish, nearly silent while you work. Every journey has the same shape, just different heights. It's intensity, not quantity.</p></div>
+      <div class="curve">
+        <svg viewBox="0 0 620 300" role="img" aria-labelledby="ct"><title id="ct">The Delight Curve: motion volume over time. Loud at Welcome and Complete, quietest at Act</title>
+          <g font-family="Geist, sans-serif" font-size="12" fill="#8a8a92">
+            <text x="52" y="50" text-anchor="end">loud</text><text x="52" y="226" text-anchor="end">quiet</text>
+            <text x="18" y="140" transform="rotate(-90 18 140)" text-anchor="middle" font-family="Geist Mono, monospace" font-size="10.5" letter-spacing="1.5">MOTION VOLUME</text>
+            <text x="596" y="272" text-anchor="end" font-family="Geist Mono, monospace" font-size="10.5" letter-spacing="1.5">TIME</text>
+          </g>
+          <path d="M64 22 V240 H600" fill="none" stroke="#cfcfd4" stroke-width="1.4"/>
+          <path d="M60 28 L64 20 L68 28 M592 236 L600 240 L592 244" fill="none" stroke="#cfcfd4" stroke-width="1.4"/>
+          <line x1="64" y1="60" x2="590" y2="60" stroke="#e4e4e8" stroke-dasharray="3 4"/>
+          <line x1="64" y1="196" x2="590" y2="196" stroke="#e4e4e8" stroke-dasharray="3 4"/>
+          <g id="vgrid" stroke="#ececef" stroke-dasharray="2 4"></g>
+          <path id="cpath2" fill="none" stroke="#b9b9c0" stroke-width="2" stroke-dasharray="7 6"/>
+          <path id="cpath" fill="none" stroke="#d31145" stroke-width="3" stroke-linecap="round"/>
+          <g id="cdots"></g>
+        </svg>
+        <div class="stg" role="group" aria-label="Stage">
+          <button type="button" data-i="0">Welcome</button><button type="button" data-i="1">Find</button><button type="button" data-i="2" aria-pressed="true">Act</button><button type="button" data-i="3">Review</button><button type="button" data-i="4">Complete</button>
+        </div>
+        <div class="legend"><span><i class="ln"></i>The Delight Curve</span><span><i class="ln d"></i>A specific journey: same shape, its own heights</span></div><p class="sd" id="sd" aria-live="polite"></p>
+      </div>
+      <div class="dials"><div class="lab dl">four dials · what sets the volume of a moment</div>
+        <div><svg class="anim a-amp" viewBox="0 0 80 32" aria-hidden="true"><circle cx="14" cy="22" r="5" fill="#c9c9cf"/><line x1="20" y1="20" x2="56" y2="12" stroke="#a1a1a8" stroke-dasharray="3 3"/><circle cx="64" cy="10" r="8" fill="#d31145"/></svg><b>Amplitude</b><span>How far it travels: position, scale, rotation, opacity</span></div>
+        <div><svg class="anim a-dur" viewBox="0 0 80 32" aria-hidden="true"><rect x="8" y="14" width="64" height="5" rx="2.5" fill="#e6e6ea"/><rect x="8" y="14" width="38" height="5" rx="2.5" fill="#d31145"/><line x1="8" y1="8" x2="8" y2="11" stroke="#a1a1a8"/><line x1="46" y1="8" x2="46" y2="11" stroke="#a1a1a8"/></svg><b>Duration</b><span>Time on screen</span></div>
+        <div><svg class="anim a-char" viewBox="0 0 80 32" aria-hidden="true"><path pathLength="100" d="M6 28 C30 28 38 6 74 6" fill="none" stroke="#4b4bc8" stroke-width="3" stroke-linecap="round"/><line x1="6" y1="29" x2="74" y2="29" stroke="#e6e6ea"/></svg><b>Character</b><span>The easing curve</span></div>
+        <div><svg class="anim a-cho" viewBox="0 0 80 32" aria-hidden="true"><rect x="10" y="5" width="40" height="5" rx="2.5" fill="#d31145"/><rect x="20" y="14" width="40" height="5" rx="2.5" fill="#e8798f"/><rect x="30" y="23" width="40" height="5" rx="2.5" fill="#f3b8c5"/></svg><b>Choreography</b><span>Order, offset and grouping</span></div>
+      </div>
+      <p class="dialnote">Volume is the sum of the four dials. Each stage gets a target, and every motion has to land near it.</p>
+    </div>
+    <div class="card span">
+      <div><span class="n">04</span><h3 style="margin-top:8px">Build on Qi's tokens, only fill real gaps</h3><p style="margin-top:8px">My first prototype looked good, but every timing in it was made up, so no market could reuse it. I rebuilt it on Qi's scale and only proposed tokens where there was a real gap.</p></div>
+      <figure class="v1" style="margin:0"><img src="img/after.jpg" alt="Rebuilt claim journey with live sliders on Qi motion tokens used as-is"><figcaption>Rebuilt on Qi's tokens, with live sliders to feel each one</figcaption></figure>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <section class="sec" id="solution">
+    <h2>solution</h2>
+    <p>Does it move like the real thing? Does it help the task? Does it create the right feeling at the right moment? I learned these by refining the team's animated icons, where most of my changes were about making the motion more natural.</p>
+  </section>
+</div>
+<div class="wide">
+  <div class="icons" id="icons">
+    <div class="icon"><div class="pair"><div class="tile" aria-hidden="true"><em>given</em><svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="bh_heart">
+<path id="bh_Vector" opacity="0.2" transform="translate(2 50.4908)" d="M60 4.00626C60 4.51897 59.2724 5.00759 57.942 5.45958C53.5877 6.94952 42.7177 8 30.0038 8C22.446 8 15.5398 7.628 10.2663 7.0112C9.40258 6.90712 8.57921 6.80304 7.81123 6.68739C2.96301 5.97904 0 5.03843 0 3.9947C0 3.12059 2.08518 2.32068 5.62371 1.66727C7.86568 1.2519 10.7057 0.891459 13.9767 0.616793C15.5473 0.482833 17.2063 0.366221 18.9488 0.274666C20.2716 0.208168 21.6367 0.146488 23.0431 0.104084C24.9903 0.0433682 26.9994 0.00674624 29.0846 0H29.9897C34.7356 0 39.2204 0.146488 43.2115 0.409589C43.7945 0.451994 44.371 0.488616 44.9258 0.537767C45.2967 0.56186 45.6534 0.5927 46.0233 0.623539C49.2943 0.891459 52.1334 1.2519 54.3904 1.67402C57.9148 2.33321 60 3.13312 60 4.00048V4.00626Z" fill="#14181C" fill-opacity="0.5"/>
+<path id="bh_Vector_2" transform="translate(7.17313 6)" d="M47.4652 12.0162C47.4172 5.33299 42.0647 -0.0476265 35.5117 0.000317936C29.0709 0.0473574 25.9337 4.49532 24.5858 7.3358C24.262 8.01878 23.2814 8.00792 22.9883 7.31137C21.7996 4.48808 18.8216 0.121536 11.7784 0.172194C5.22446 0.220138 -0.0485123 5.67674 0.000336681 12.3609C0.024761 15.7713 1.43233 18.8397 3.67305 21.0234L3.67124 21.0243L22.4166 39.321C23.2606 40.1442 24.6102 40.1342 25.4425 39.2984L43.92 20.7322L43.9182 20.7313C46.1273 18.5159 47.4905 15.4266 47.4652 12.0162Z" fill="#E00842"/>
+</g>
+</svg>
+</div><div class="tile mine" aria-hidden="true"><em>mine</em><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="h_heart">
+<path id="h_Vector" opacity="0.2" transform="translate(2 50.4908)" d="M60 4.00626C60 4.51897 59.2724 5.00759 57.942 5.45958C53.5877 6.94952 42.7177 8 30.0038 8C22.446 8 15.5398 7.628 10.2663 7.0112C9.40258 6.90712 8.57921 6.80304 7.81123 6.68739C2.96301 5.97904 0 5.03843 0 3.9947C0 3.12059 2.08518 2.32068 5.62371 1.66727C7.86568 1.2519 10.7057 0.891459 13.9767 0.616793C15.5473 0.482833 17.2063 0.366221 18.9488 0.274666C20.2716 0.208168 21.6367 0.146488 23.0431 0.104084C24.9903 0.0433682 26.9994 0.00674624 29.0846 0H29.9897C34.7356 0 39.2204 0.146488 43.2115 0.409589C43.7945 0.451994 44.371 0.488616 44.9258 0.537767C45.2967 0.56186 45.6534 0.5927 46.0233 0.623539C49.2943 0.891459 52.1334 1.2519 54.3904 1.67402C57.9148 2.33321 60 3.13312 60 4.00048V4.00626Z" fill="#14181C" fill-opacity="0.5"/>
+<path id="h_Vector_2" transform="translate(7.17313 6)" d="M47.4652 12.0162C47.4172 5.33299 42.0647 -0.0476265 35.5117 0.000317936C29.0709 0.0473574 25.9337 4.49532 24.5858 7.3358C24.262 8.01878 23.2814 8.00792 22.9883 7.31137C21.7996 4.48808 18.8216 0.121536 11.7784 0.172194C5.22446 0.220138 -0.0485123 5.67674 0.000336681 12.3609C0.024761 15.7713 1.43233 18.8397 3.67305 21.0234L3.67124 21.0243L22.4166 39.321C23.2606 40.1442 24.6102 40.1342 25.4425 39.2984L43.92 20.7322L43.9182 20.7313C46.1273 18.5159 47.4905 15.4266 47.4652 12.0162Z" fill="#E00842"/>
+</g>
+</svg></div></div><b>Heartbeat</b><span>The given pump was linear, with the second beat bigger. I made the first beat bigger and the second follow close behind, like a real heartbeat.</span></div>
+    <div class="icon"><div class="pair"><div class="tile" aria-hidden="true"><em>given</em><svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="bc_coin-reward">
+<path id="bc_shadow" opacity="0.2" transform="translate(4 47.9088)" d="M60 5.00711C60 5.64847 59.2735 6.2594 57.9421 6.82363C53.5878 8.68684 42.719 10 30.0032 10C22.447 10 15.5406 9.53522 10.266 8.76396C9.40106 8.63406 8.57876 8.50416 7.81185 8.36005C2.96329 7.47513 0 6.29796 0 4.9929C0 3.90096 2.0856 2.90035 5.62403 2.08444C7.86724 1.56485 10.7048 1.11428 13.9769 0.77127C15.547 0.602811 17.2065 0.458697 18.9491 0.343008C20.272 0.259793 21.6375 0.18267 23.0435 0.129899C24.9906 0.0527734 26.9995 0.00811853 29.085 0H29.9904C34.7367 0 39.221 0.182671 43.2111 0.511471C43.7948 0.564242 44.37 0.610931 44.926 0.67182C45.2967 0.702265 45.6524 0.740821 46.0231 0.779384C49.2931 1.11427 52.1328 1.56486 54.3888 2.09256C57.9144 2.91659 59.9979 3.91719 59.9979 5.00102V5.00914L60 5.00711Z" fill="#14181C" fill-opacity="0.5"/>
+<g id="bc_gift_box_top" transform="translate(8.60498 31.7939)">
+<g id="bc_box_lid" transform="translate(-8.56675e-05 4.05898)">
+<path id="bc_Vector" transform="translate(12.952 1.94377e-05)" d="M0 6.57616L1.49376 9.15871L7.09873 2.5586L5.95122 0L0 6.57616Z" fill="#E84671"/>
+<path id="bc_Vector_2" transform="translate(0.00191579 1.94377e-05)" d="M18.901 0L8.23109 4.56194L0 12.621L12.9454 6.5805L18.901 0Z" fill="#860528"/>
+<path id="bc_Vector_3" transform="translate(-8.56675e-05 6.57821)" d="M0 6.04484L1.76377 8.11132L14.4457 2.59127L12.9542 0L0 6.04484Z" fill="#B30635"/>
+</g>
+<g id="bc_ribbon" transform="translate(0.131344 1.68737e-05)">
+<path id="bc_Vector_4" transform="translate(2.98306 14.0301)" d="M0 1.19112L2.62825 0L4.43779 2.19714L2.09258 3.2184L0 1.18894V1.19112Z" fill="#F7C926"/>
+<path id="bc_Vector_5" transform="translate(2.98306 6.52834)" d="M0 8.69273L7.79117 0.953761L10.021 0L2.62825 7.50161L0 8.69273Z" fill="#F7C926"/>
+<path id="bc_Vector_6" transform="translate(15.7583 5.96693)" d="M0.00217966 1.46984L1.18239 4.16126L2.43665 2.68272L1.2869 0L0 1.46984H0.00217966Z" fill="#F7C926"/>
+<path id="bc_Vector_7" transform="translate(3.88439 5.96693)" d="M13.1654 0L1.54389 5.2718L0 6.78301L11.8785 1.46984L13.1654 0Z" fill="#F7C926"/>
+<path id="bc_Vector_8" transform="translate(0.00355409 4.49669)" d="M0.126314 5.69224C0.126314 5.69224 4.71222 7.57146 8.25943 5.91871C9.02592 5.42223 9.27196 4.9976 9.27196 4.9976L2.58258 4.29209C2.27772 3.08355 2.32342 1.81405 2.7132 0.631651C2.87651 0.137351 2.24285 -0.226301 1.8988 0.165656L0.746932 1.46783L0 3.66061L0.124134 5.69224H0.126314Z" fill="#F7C926"/>
+<path id="bc_Vector_9" transform="translate(-4.06383e-06 3.17478)" d="M9.02945 6.74429L3.60954 3.09258C3.49848 3.01637 3.35695 2.99894 3.23065 3.04249C2.84522 3.17314 1.99598 3.53896 1.21207 4.42957C0.153788 5.63157 0.132021 7.01431 0.132021 7.01431L0.00788699 4.98268C-0.0269536 4.40563 0.0536386 3.82641 0.249617 3.28202C0.611087 2.27165 1.25996 1.38756 2.1179 0.743011L2.88876 0.161613C3.20886 -0.0800938 3.65963 -0.047436 3.94271 0.237821L9.53896 5.86894L9.02945 6.74647V6.74429Z" fill="#F7C926"/>
+<path id="bc_Vector_10" transform="translate(5.82191 1.68737e-05)" d="M3.93292 9.44648L2.80061 3.01187C2.77666 2.87904 2.81803 2.74403 2.90949 2.64387C3.18604 2.34337 3.86545 1.71841 4.99776 1.36348C6.52639 0.884419 7.79804 1.42662 7.79804 1.42662L5.99068 0.485924C5.47678 0.218087 4.91501 0.0591332 4.33796 0.0155825C3.26662 -0.0649863 2.19742 0.168002 1.2589 0.688433L0.414043 1.15661C0.0634604 1.35041 -0.0911764 1.77503 0.0547184 2.14956L2.92475 9.55318L3.93292 9.4443V9.44648Z" fill="#F7C926"/>
+</g>
+</g>
+<g id="bc_gift_box_main" transform="translate(15)">
+<path id="bc_box_inside" transform="translate(2.80952 21.4967)" d="M0 3.90866L19.3974 0L40.8962 3.21621L23.9768 7.41668L0 3.9065V3.90866Z" fill="#860528"/>
+<g id="bc_main_coin" transform="translate(13.4096 12.672)">
+<path id="bc_Vector_11" d="M10.1255 0C4.5358 0 0 4.49444 0 10.0232C0 15.552 4.5358 20.0464 10.1255 20.0464C15.7153 20.0464 20.2511 15.552 20.2511 10.0232C20.2511 4.49444 15.7153 0 10.1255 0Z" fill="#F7C926"/>
+<path id="bc_Vector_12" transform="translate(1.6219 1.60291)" d="M8.50328 0C3.80852 0 0 3.77585 0 8.41836C0 13.0609 3.80852 16.8367 8.50328 16.8367C13.198 16.8367 17.0066 13.0609 17.0066 8.41836C17.0066 3.77585 13.198 0 8.50328 0Z" fill="#F7C926"/>
+<path id="bc_Vector_13" transform="translate(1.43554 1.4151)" d="M8.69052 17.2112C3.89777 17.2112 0 13.3505 0 8.60562C0 3.86077 3.89777 0 8.69052 0C13.4833 0 17.381 3.86077 17.381 8.60562C17.381 13.3505 13.4833 17.2112 8.69052 17.2112ZM8.69052 0.374543C4.10463 0.374543 0.37453 4.06764 0.37453 8.60562C0.37453 13.1436 4.10463 16.8367 8.69052 16.8367C13.2764 16.8367 17.0065 13.1436 17.0065 8.60562C17.0065 4.06764 13.2764 0.374543 8.69052 0.374543Z" fill="#FCE8A1"/>
+<path id="bc_Vector_14" transform="translate(6.03112 5.18886)" d="M4.09378 0L5.35894 2.56296L8.18755 2.97451L6.14064 4.96913L6.6241 7.78468L4.09378 6.45421L1.56345 7.78468L2.04691 4.96913L0 2.97451L2.82862 2.56296L4.09378 0Z" fill="white"/>
+</g>
+<g id="bc_box_front" transform="translate(2.8133 24.7067)">
+<path id="bc_box_side_1" transform="translate(-5.03197e-05 0.701141)" d="M2.80028 25.009L23.9485 29.9215L23.9615 3.50148L0 0L2.80028 25.0068V25.009Z" fill="#E32155"/>
+<path id="bc_box_side_2" transform="translate(23.9552 1.86617e-05)" d="M0 4.21352V30.6227L14.6678 25.0895L16.9173 0L0 4.21352Z" fill="#E84671"/>
+<path id="bc_Vector_15" transform="translate(29.8437 1.11038)" d="M0 27.2954L3.60383 25.9366L6.46296 0L2.74807 0.949402L0 27.2954Z" fill="#FF7A85"/>
+<path id="bc_Vector_16" transform="translate(6.71363 1.68269)" d="M2.72192 25.5708L0 0L4.5968 0.67721L6.48906 26.4462L2.71974 25.5708H2.72192Z" fill="#FF7A85"/>
+</g>
+<g id="bc_small_coin_8" opacity="0" transform="translate(36.5205 17.9561)">
+<path id="bc_Vector_17" transform="translate(0.166992 0.164062)" d="M5.08224 0.369476C5.06264 0.328103 5.03867 0.288903 5.01037 0.25624C4.98859 0.230109 4.96685 0.206153 4.94072 0.184377L4.83621 0.0776802L4.80787 0.0972839C4.26784 -0.166198 3.15294 0.112516 2.02715 0.848523C0.664018 1.73696 -0.209143 2.96291 0.0434506 3.61399L0.0042167 3.6423L0.156633 3.79255C0.156633 3.79255 0.171897 3.8078 0.17843 3.81434L0.182789 3.81868C0.221985 3.8557 0.265557 3.88618 0.313463 3.91014C0.846959 4.18886 1.97271 3.91014 3.11156 3.1676C4.49865 2.26175 5.38056 1.00749 5.08006 0.367296" fill="#F7C926"/>
+<path id="bc_Vector_18" d="M2.02877 0.85359C0.639507 1.75944 -0.240228 3.00936 0.0580945 3.65173C0.360772 4.2941 1.73045 4.07852 3.11754 3.17267C4.50028 2.26681 5.38654 1.01256 5.08822 0.370184C4.97063 0.124122 4.69189 0 4.31083 0C3.71854 0 2.87583 0.298319 2.02659 0.85359H2.02877Z" fill="#F7C926"/>
+<path id="bc_Vector_19" transform="translate(0.323242 0.23584)" d="M3.79486 0.101973C3.29185 0.101973 2.5515 0.376347 1.84162 0.842339C1.27111 1.21688 0.778965 1.66545 0.458867 2.10749C0.149657 2.53211 0.0342585 2.91099 0.143135 3.14616C0.193219 3.25722 0.293404 3.33344 0.434944 3.37481C0.515513 3.39877 0.606918 3.40965 0.709262 3.40965C1.21227 3.40965 1.95268 3.13527 2.66256 2.66928C3.23307 2.29474 3.72516 1.84617 4.04526 1.40413C4.35447 0.979514 4.46987 0.600633 4.36099 0.365459C4.31091 0.254405 4.21078 0.17818 4.06924 0.136807C3.98867 0.112854 3.89721 0.101973 3.79486 0.101973ZM0.711442 3.51416C0.59821 3.51416 0.495887 3.5011 0.406608 3.47497C0.234583 3.42489 0.112665 3.32908 0.0495162 3.18971C-0.0767808 2.91752 0.040806 2.5125 0.376146 2.04869C0.704954 1.59576 1.2036 1.13848 1.785 0.757412C2.67779 0.173833 3.5858 -0.109243 4.09752 0.0388288C4.26954 0.0889121 4.39152 0.184723 4.45466 0.324085C4.57878 0.596277 4.46337 1.0013 4.12803 1.46511C3.79923 1.91804 3.30058 2.37532 2.71918 2.75639C1.98535 3.23762 1.23841 3.51416 0.713622 3.51416" fill="#FCE8A1"/>
+</g>
+<g id="bc_small_coin_7" opacity="0" transform="translate(11 13)">
+<path id="bc_Vector_20" transform="translate(0 0.088589)" d="M0.0322816 0.20526C0.0436623 0.182499 0.0566687 0.161361 0.0729268 0.141852C0.0843074 0.127219 0.0973123 0.114215 0.111945 0.102834L0.170491 0.0426799L0.186765 0.0540617C0.485913 -0.0922608 1.10535 0.0621919 1.73128 0.471895C2.48728 0.96614 2.97336 1.64572 2.83354 2.00827L2.8547 2.02454L2.77015 2.10908C2.77015 2.10908 2.76201 2.1172 2.75713 2.12208H2.75388V2.12534C2.73274 2.14485 2.70836 2.1611 2.68073 2.17574C2.38483 2.33019 1.75888 2.17574 1.12645 1.76278C0.355814 1.25879 -0.133551 0.562939 0.0322816 0.206888" fill="#F7C926"/>
+<path id="bc_Vector_21" transform="translate(0.0896827)" d="M1.7301 0.47144C0.959466 -0.0309343 0.200224 -0.151236 0.0327663 0.204815C-0.134692 0.560867 0.356298 1.25671 1.12693 1.76071C1.89756 2.26309 2.65684 2.38339 2.8243 2.02734C2.99176 1.67129 2.50073 0.975439 1.7301 0.47144Z" fill="#F7C926"/>
+<path id="bc_Vector_22" transform="translate(0.266861 0.129785)" d="M0.225764 0.0195089C0.131467 0.0487734 0.0631883 0.102422 0.0274205 0.178835C-0.0424891 0.328409 0.0225606 0.554398 0.207902 0.811275C0.389993 1.06328 0.667975 1.31691 0.989885 1.52826C1.39959 1.79652 1.81256 1.94771 2.1052 1.94771C2.16699 1.94771 2.22552 1.93958 2.27592 1.9282C2.37022 1.89894 2.4385 1.84529 2.47427 1.76888C2.54418 1.6193 2.47913 1.39331 2.29378 1.13644C2.11169 0.884437 1.83367 0.630815 1.51176 0.419461C1.10206 0.151203 0.689127 0 0.396482 0C0.334701 0 0.276164 0.00812823 0.225764 0.0195089ZM1.02239 1.48111C0.705361 1.273 0.43223 1.02425 0.255017 0.778757C0.0826821 0.54139 0.019301 0.331663 0.07783 0.201598C0.107095 0.141444 0.162372 0.0959261 0.240411 0.0747906C0.285933 0.0617842 0.337949 0.0568992 0.393227 0.0568992C0.672865 0.0568992 1.08256 0.209728 1.47925 0.466605C1.79629 0.674709 2.06942 0.923458 2.24663 1.16895C2.41896 1.40632 2.48239 1.61605 2.42386 1.74611C2.39459 1.80627 2.33931 1.8518 2.26128 1.87293C2.21575 1.88594 2.16374 1.89081 2.10846 1.89081C1.82882 1.89081 1.41909 1.73798 1.02239 1.48111Z" fill="#FCE8A1"/>
+</g>
+<g id="bc_small_coin_1" opacity="0" transform="translate(2.01758 11.2632)">
+<path id="bc_Vector_23" transform="translate(0.150773 0.160937)" d="M4.78125 0.343111C4.78125 0.343111 4.73587 0.271492 4.70961 0.235676L4.64758 0.173594L4.54965 0.0756904L4.52342 0.0924206C4.01484 -0.158287 2.96898 0.109123 1.90646 0.796778C0.629042 1.63486 -0.199443 2.78811 0.0417135 3.39459L0.00586319 3.42085L0.149148 3.56411L0.165878 3.58084C0.201694 3.61665 0.247064 3.64291 0.290043 3.66918C0.789071 3.92705 1.85154 3.66917 2.92362 2.97196C4.2273 2.12433 5.05821 0.944805 4.77169 0.338331" fill="#F7C926"/>
+<path id="bc_Vector_24" d="M1.90461 0.797872C3.20829 -0.0497587 4.49288 -0.255079 4.7794 0.341844C5.06593 0.941155 4.23501 2.12782 2.93133 2.97545C1.62765 3.82308 0.343064 4.02843 0.0565407 3.4315C-0.229982 2.82503 0.600932 1.6455 1.90461 0.797872Z" fill="#F7C926"/>
+<path id="bc_Vector_25" transform="translate(0.306388 0.217797)" d="M1.66973 0.713918C1.12533 1.07207 0.652563 1.49946 0.349326 1.92924C0.0365379 2.36619 -0.0709129 2.75061 0.046084 3.00132C0.108164 3.13503 0.215582 3.22337 0.375558 3.26874C0.456739 3.295 0.554681 3.30456 0.662127 3.30456C1.15399 3.30456 1.85834 3.04669 2.54599 2.59064C3.09038 2.23249 3.56315 1.8051 3.86639 1.37531C4.17918 0.938365 4.28663 0.553949 4.16963 0.303242C4.10755 0.169531 4.00008 0.0811874 3.8401 0.0358212C3.75892 0.0095566 3.66104 0 3.55359 0C3.06173 0 2.35738 0.257868 1.66973 0.713918ZM0.401848 3.178C0.268137 3.14219 0.179813 3.061 0.124896 2.96311C0.0270011 2.74105 0.124901 2.39245 0.428138 1.98177C0.731375 1.57108 1.18741 1.14369 1.73181 0.795091C2.40036 0.358143 3.09756 0.0978744 3.57032 0.0978744C3.65866 0.0978744 3.74942 0.0979 3.82821 0.124165C3.96192 0.15998 4.05024 0.241138 4.10516 0.339034C4.20306 0.561089 4.10516 0.909689 3.80192 1.32037C3.49868 1.73105 3.04264 2.15847 2.49825 2.50708C1.82969 2.94402 1.1325 3.20426 0.659737 3.20426C0.571393 3.20426 0.480642 3.20427 0.401848 3.178Z" fill="#FCE8A1"/>
+</g>
+<g id="bc_small_coin_2" opacity="0" transform="translate(0 2.20361)">
+<path id="bc_Vector_26" transform="translate(0.0909745 0.0885613)" d="M2.77798 0.207561C2.77798 0.207561 2.75168 0.162192 2.74213 0.145478C2.74213 0.145478 2.71589 0.119237 2.70634 0.109686L2.65381 0.0476041H2.63708C2.3434 -0.0861067 1.73456 0.0643202 1.11137 0.46784C0.361638 0.959705 -0.111139 1.62826 0.0225717 1.98641L0.00584149 2.00311L0.087044 2.08428L0.0966041 2.09384C0.113318 2.11056 0.141924 2.12965 0.168188 2.14637C0.461874 2.29918 1.07794 2.14637 1.70352 1.73569C2.4628 1.23666 2.94512 0.556157 2.78276 0.200391" fill="#F7C926"/>
+<path id="bc_Vector_27" d="M1.10988 0.46564C1.86916 -0.0333872 2.6189 -0.150403 2.77887 0.207751C2.93885 0.556354 2.45653 1.24402 1.69963 1.74305C0.940343 2.24208 0.19061 2.35906 0.0306348 2.00091C-0.129341 1.64276 0.352978 0.964668 1.10988 0.46564Z" fill="#F7C926"/>
+<path id="bc_Vector_28" transform="translate(0.169925 0.128642)" d="M0.975356 0.417846C0.653018 0.623188 0.385603 0.873884 0.206526 1.1222C0.0274492 1.37291 -0.0441816 1.59497 0.0274492 1.74778C0.0632645 1.82896 0.125303 1.87194 0.223198 1.90059C0.275727 1.91731 0.330635 1.91732 0.392715 1.91732C0.679238 1.91732 1.08994 1.76449 1.49108 1.50662C1.81342 1.30128 2.08083 1.05058 2.25991 0.802261C2.43898 0.551553 2.51061 0.329499 2.43898 0.176687C2.40317 0.0955054 2.34107 0.0525164 2.24318 0.016701C2.19065 0.00715025 2.13574 0 2.07366 0C1.78714 0 1.37649 0.152805 0.975356 0.410676V0.420236V0.417846ZM0.235148 1.85524C0.153967 1.83853 0.101456 1.79316 0.0751913 1.73108C0.0226621 1.60692 0.0751913 1.39202 0.254268 1.16041C0.433345 0.919258 0.70075 0.66854 1.01354 0.463198C1.40751 0.212491 1.80864 0.0620823 2.08561 0.0620823C2.13814 0.0620823 2.19303 0.0620695 2.2384 0.0787833C2.31958 0.0954972 2.37215 0.140868 2.39841 0.202948C2.45094 0.327108 2.39841 0.542004 2.21933 0.77361C2.04026 1.01477 1.77285 1.26549 1.46006 1.47083C1.0661 1.72153 0.664907 1.87194 0.387935 1.87194C0.335406 1.87194 0.280514 1.87196 0.235148 1.85524Z" fill="#FCE8A1"/>
+</g>
+<g id="bc_small_coin_3" opacity="0" transform="translate(13.2217 2.20361)">
+<path id="bc_Vector_29" transform="translate(-1.89586e-05 0.114873)" d="M0.0427648 0.258599C0.0427648 0.258599 0.0690224 0.206078 0.095287 0.177426C0.095287 0.177426 0.121538 0.141618 0.140639 0.124904L0.212282 0.0532612L0.229012 0.0699914C0.603879 -0.118636 1.38941 0.0795329 2.17496 0.597662C3.13003 1.22324 3.73652 2.08042 3.55983 2.53408L3.58606 2.55081L3.47863 2.65824L3.4619 2.67494C3.43563 2.70121 3.4094 2.72031 3.37358 2.73703C2.99872 2.93282 2.21318 2.73704 1.41808 2.21891C0.443899 1.58618 -0.172128 0.709878 0.0427648 0.263379" fill="#F7C926"/>
+<path id="bc_Vector_30" transform="translate(0.119617 -5.95845e-06)" d="M2.17406 0.595089C1.19988 -0.037649 0.24482 -0.190472 0.0394785 0.256027C-0.165863 0.702525 0.450164 1.57644 1.41479 2.21156C2.38897 2.8443 3.34403 2.99709 3.54937 2.5506C3.76427 2.1041 3.13869 1.23022 2.17406 0.595089Z" fill="#F7C926"/>
+<path id="bc_Vector_31" transform="translate(0.337438 0.158551)" d="M0.284555 0.0357921C0.167559 0.0716074 0.0792023 0.133704 0.0338361 0.231599C-0.0545085 0.420227 0.0338198 0.704352 0.255875 1.02669C0.487481 1.34903 0.83611 1.65944 1.23724 1.92924C1.75537 2.2683 2.27353 2.45692 2.63885 2.45692C2.72003 2.45692 2.79163 2.44737 2.85371 2.43065C2.97071 2.39484 3.05907 2.32321 3.10443 2.22532C3.19278 2.03669 3.10439 1.75256 2.88234 1.43023C2.65073 1.11744 2.30216 0.79748 1.90103 0.527671C1.3829 0.188618 0.864741 0 0.499424 0C0.418243 0 0.346635 0.00954727 0.284555 0.0262611V0.0357921ZM1.29454 1.87433C0.893412 1.61646 0.554351 1.29411 0.329908 0.990869C0.115015 0.687632 0.0362378 0.427396 0.107869 0.26742C0.143684 0.19579 0.215282 0.14325 0.313177 0.107434C0.365707 0.0907206 0.437354 0.0907335 0.508985 0.0907335C0.867138 0.0907335 1.37571 0.286506 1.87474 0.608844C2.27587 0.866715 2.61493 1.18907 2.83937 1.49231C3.05427 1.79554 3.13304 2.05578 3.06141 2.21576C3.0256 2.29694 2.954 2.34948 2.8561 2.37574C2.80358 2.39246 2.73193 2.39244 2.6603 2.39244C2.30214 2.39244 1.79357 2.19667 1.29454 1.87433Z" fill="#FCE8A1"/>
+</g>
+<g id="bc_small_coin_4" opacity="0" transform="translate(28.6475 5.50928)">
+<path id="bc_Vector_32" transform="translate(0.150556 0.148614)" d="M4.7813 0.343111C4.7813 0.343111 4.73593 0.271492 4.70966 0.235676L4.64758 0.173594L4.5497 0.0756904L4.52341 0.0924206C4.01484 -0.158287 2.96904 0.109123 1.90651 0.796778C0.629098 1.63486 -0.199446 2.78811 0.0417113 3.39459L0.00591928 3.42085L0.149146 3.56411L0.165876 3.58084C0.201691 3.61665 0.247062 3.64291 0.290041 3.66918C0.789068 3.92705 1.8516 3.66917 2.92367 2.97196C4.22735 2.12433 5.05827 0.944805 4.77174 0.338331" fill="#F7C926"/>
+<path id="bc_Vector_33" d="M1.90461 0.795091C0.600932 1.64272 -0.229982 2.82225 0.0565407 3.42872C0.343064 4.0352 1.62765 3.82986 2.93133 2.98223C4.23501 2.13459 5.06593 0.955068 4.7794 0.348594C4.67196 0.116988 4.40458 0 4.04642 0C3.49248 0 2.69733 0.276971 1.90461 0.804651V0.795091Z" fill="#F7C926"/>
+<path id="bc_Vector_34" transform="translate(0.298975 0.215627)" d="M3.57128 0.0968144C3.09851 0.0968144 2.40126 0.354696 1.73271 0.794031C1.19786 1.14263 0.732272 1.57002 0.429035 1.98071C0.142512 2.38184 0.0279075 2.73998 0.135354 2.95488C0.18072 3.06232 0.278594 3.13396 0.412305 3.16977C0.483936 3.18649 0.572299 3.20559 0.670194 3.20559C1.14296 3.20559 1.84015 2.94771 2.50871 2.50838C3.04355 2.15977 3.5092 1.73238 3.81243 1.3217C4.09896 0.920569 4.21356 0.562426 4.10612 0.347534C4.06075 0.240088 3.96282 0.168451 3.82911 0.132636C3.75748 0.115922 3.66917 0.0968144 3.57128 0.0968144ZM0.670194 3.3035C0.562748 3.3035 0.464865 3.29394 0.383683 3.26768C0.223708 3.22231 0.106729 3.13397 0.0446493 3.00026C-0.0723476 2.74239 0.044654 2.36752 0.347891 1.92818C0.660679 1.50079 1.12384 1.07101 1.66823 0.712858C2.50631 0.158913 3.36352 -0.0989787 3.83867 0.0347321C3.99864 0.0800983 4.11562 0.168442 4.1777 0.302152C4.2947 0.560023 4.1777 0.934889 3.87446 1.37422C3.56167 1.80162 3.09851 2.23143 2.55412 2.58958C1.86646 3.04563 1.16206 3.3035 0.670194 3.3035Z" fill="#FCE8A1"/>
+</g>
+<g id="bc_small_coin_5" opacity="0" transform="translate(39.665)">
+<path id="bc_Vector_35" transform="translate(0.0933798 0.0861631)" d="M2.77798 0.20759C2.77798 0.20759 2.75174 0.162221 2.74219 0.145508C2.74219 0.145508 2.71589 0.119237 2.70634 0.109686L2.65381 0.0476041H2.63708C2.3434 -0.0861067 1.73456 0.0643202 1.11137 0.46784C0.361638 0.959705 -0.111139 1.62828 0.0225717 1.98644L0.00589978 2.00314L0.087044 2.08431L0.0966041 2.09387C0.113318 2.11059 0.141982 2.12968 0.168247 2.14639C0.461933 2.29921 1.07794 2.1464 1.70352 1.73572C2.4628 1.23669 2.94512 0.556186 2.78276 0.20042" fill="#F7C926"/>
+<path id="bc_Vector_36" d="M1.11069 0.463198C0.351401 0.962226 -0.130918 1.64273 0.0314453 1.9985C0.200971 2.3471 0.950714 2.23011 1.71 1.74064C2.46929 1.24161 2.95155 0.561104 2.78918 0.205338C2.7271 0.0716273 2.57434 0 2.36184 0C2.0395 0 1.57629 0.159961 1.11308 0.463198H1.11069Z" fill="#F7C926"/>
+<path id="bc_Vector_37" transform="translate(0.174684 0.139408)" d="M2.08083 0.0468778C1.80386 0.0468778 1.40273 0.199674 1.00876 0.447994C0.69597 0.653335 0.428565 0.894503 0.249488 1.14521C0.0799621 1.37682 0.0178914 1.58216 0.0799714 1.71587C0.106236 1.77795 0.161134 1.82332 0.239928 1.84004C0.285294 1.84959 0.337856 1.85674 0.392773 1.85674C0.669745 1.85674 1.07088 1.70394 1.46484 1.45562C1.77763 1.25028 2.04504 0.999562 2.22411 0.758405C2.39364 0.526799 2.45571 0.321454 2.39363 0.187743C2.36737 0.125664 2.31247 0.0802927 2.23367 0.0635788C2.18831 0.0540281 2.13575 0.0468778 2.08083 0.0468778ZM0.392773 1.91404C0.330693 1.91404 0.275785 1.91405 0.223256 1.89734C0.125361 1.87107 0.0632645 1.81615 0.0274492 1.74452C-0.0441816 1.59171 0.0274492 1.36966 0.206526 1.11895C0.385603 0.868242 0.662568 0.619904 0.975356 0.414563C1.46722 0.0922242 1.95671 -0.0581771 2.24323 0.0206167C2.34113 0.0468813 2.40317 0.101773 2.43898 0.173403C2.51061 0.326216 2.43898 0.548299 2.25991 0.799007C2.08083 1.04971 1.80386 1.29802 1.49108 1.50336C1.08994 1.77079 0.679296 1.91404 0.392773 1.91404Z" fill="#FCE8A1"/>
+</g>
+</g>
+</g>
+</svg></div><div class="tile mine coin81" aria-hidden="true"><em>mine</em><svg viewBox="0 0 81 81" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g id="c_RE-coin-reward" clip-path="url(#c_clip0_2899_24298)">
 <path id="c_shadow" opacity="0.2" transform="translate(8 62.9088)" d="M60 5.00711C60 5.64847 59.2735 6.2594 57.9421 6.82363C53.5878 8.68684 42.719 10 30.0032 10C22.447 10 15.5406 9.53522 10.266 8.76396C9.40106 8.63406 8.57876 8.50416 7.81185 8.36005C2.96329 7.47513 0 6.29796 0 4.9929C0 3.90096 2.0856 2.90035 5.62403 2.08444C7.86724 1.56485 10.7048 1.11428 13.9769 0.77127C15.547 0.602811 17.2065 0.458697 18.9491 0.343008C20.272 0.259793 21.6375 0.18267 23.0435 0.129899C24.9906 0.0527734 26.9995 0.00811853 29.085 0H29.9904C34.7367 0 39.221 0.182671 43.2111 0.511471C43.7948 0.564242 44.37 0.610931 44.926 0.67182C45.2967 0.702265 45.6524 0.740821 46.0231 0.779384C49.2931 1.11427 52.1328 1.56486 54.3888 2.09256C57.9144 2.91659 59.9979 3.91719 59.9979 5.00102V5.00914L60 5.00711Z" fill="#14181C" fill-opacity="0.5"/>
 <g id="c_gift-box-top" transform="translate(12.6055 46.7939)">
@@ -4538,19 +4752,6 @@ body{font-size:14px}
 </defs>
 </svg></div></div><b>Coin burst</b><span>I reshaped each coin's path into a U-shaped projectile arc, slowing at the top, with more natural timing.</span></div>
     <div class="icon"><div class="pair"><div class="tile" aria-hidden="true"><em>given</em><svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-<style>
-
-@keyframes bt_kf_Vector_opacity_0 { 0% { animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1); opacity: 0; } 40.05% { animation-timing-function: linear; opacity: 0.2; } 100% { opacity: 0.2; } }
-#bt_Vector { animation: bt_kf_Vector_opacity_0 2s linear infinite; }
-@keyframes bt_kf_circle_transform_0 {
-  0% { animation-timing-function: cubic-bezier(0.4, 1.75, 0.3, 1); transform: translateX(7.95px) translateY(5.964px) translate(24.5px, 24.5px) scaleX(0) scaleY(0) translate(-24.5px, -24.5px); }
-  40.05% { transform: translateX(7.95px) translateY(5.964px) translate(24.5px, 24.5px) scaleX(1) scaleY(1) translate(-24.5px, -24.5px); }
-  100% { transform: translateX(7.95px) translateY(5.964px) translate(24.5px, 24.5px) scaleX(1) scaleY(1) translate(-24.5px, -24.5px); }
-}
-#bt_circle { transform-origin: 0 0; animation: bt_kf_circle_transform_0 2s linear infinite; }
-@keyframes bt_kf_Check_path-trim_0 { 0% { stroke-dasharray: 0 1; visibility: hidden; } 19.95% { animation-timing-function: cubic-bezier(0.45, 1.45, 0.8, 1); stroke-dasharray: 0 1; visibility: hidden; } 50.05% { stroke-dasharray: 1 1; visibility: visible; } 100% { stroke-dasharray: 1 1; visibility: visible; } }
-#bt_Check { stroke-dashoffset: 0; animation: bt_kf_Check_path-trim_0 2s linear infinite; }
-</style>
 <g id="bt_success">
 <path id="bt_Vector" opacity="0.140602" transform="translate(12.9829 50.7219)" d="M38.0338 3.0762C38.0338 3.47266 37.5723 3.85443 36.7342 4.1995C33.9758 5.35216 27.0852 6.16709 19.0222 6.16709C14.2322 6.16709 9.8559 5.88076 6.51402 5.40355C5.96765 5.32279 5.4425 5.24203 4.95447 5.15393C1.87782 4.6033 0 3.87646 0 3.0762C0 2.40076 1.32084 1.78405 3.56468 1.27747C4.9863 0.95443 6.78455 0.682785 8.85864 0.469873C9.8506 0.367089 10.9062 0.278986 12.0096 0.212909C12.8477 0.154175 13.7123 0.117466 14.6035 0.0807572C15.8395 0.0293648 17.1126 0 18.4334 0H19.0063C22.014 0 24.8572 0.110127 27.3875 0.315697C27.7535 0.345064 28.1249 0.374429 28.475 0.411138C28.7031 0.433163 28.9365 0.455189 29.1699 0.477214C31.244 0.690126 33.0422 0.961773 34.4744 1.28481C36.713 1.79139 38.0285 2.41544 38.0285 3.08355" fill="#14181C" fill-opacity="0.5"/>
 <path id="bt_circle" transform="translate(7.94971 5.96411)" d="M49 24.5C49 38.0312 38.0312 49 24.5 49C10.9687 49 0 38.0312 0 24.5C0 10.9687 10.9687 0 24.5 0C38.0312 0 49 10.9687 49 24.5Z" fill="#229F64"/>
@@ -4558,78 +4759,6 @@ body{font-size:14px}
 </g>
 </svg>
 </div><div class="tile mine" aria-hidden="true"><em>mine</em><svg viewBox="0 0 63 63" fill="none" xmlns="http://www.w3.org/2000/svg">
-<style>
-@keyframes t_kf_Vector_opacity_0 {
-  0% {
-    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
-    opacity: 0;
-  }
-  40.05% {
-    animation-timing-function: linear;
-    opacity: 0.2;
-  }
-  100% {
-    opacity: 0.2;
-  }
-}
-#t_Vector {
-  animation: t_kf_Vector_opacity_0 2s linear infinite;
-}
-@keyframes t_kf_circle_transform_0 {
-  0% {
-    animation-timing-function: cubic-bezier(0.4, 1.75, 0.3, 1);
-    transform: translateX(6.95px) translateY(4.964px) translate(24.5px, 24.5px) scaleX(0) scaleY(0) translate(-24.5px, -24.5px);
-  }
-  40.05% {
-    transform: translateX(6.95px) translateY(4.964px) translate(24.5px, 24.5px) scaleX(1) scaleY(1) translate(-24.5px, -24.5px);
-  }
-  100% {
-    transform: translateX(6.95px) translateY(4.964px) translate(24.5px, 24.5px) scaleX(1) scaleY(1) translate(-24.5px, -24.5px);
-  }
-}
-#t_circle {
-  transform-origin: 0 0;
-  animation: t_kf_circle_transform_0 2s linear infinite;
-}
-@keyframes t_kf_Check_transform_0 {
-  0% {
-    animation-timing-function: cubic-bezier(0.4, 1.75, 0.3, 1);
-    transform: translateX(16px) translateY(19px) translate(15.3px, 10.941px) scaleX(0) scaleY(0) translate(-15.3px, -10.941px);
-  }
-  40.05% {
-    transform: translateX(16px) translateY(19px) translate(15.3px, 10.941px) scaleX(1) scaleY(1) translate(-15.3px, -10.941px);
-  }
-  100% {
-    transform: translateX(16px) translateY(19px) translate(15.3px, 10.941px) scaleX(1) scaleY(1) translate(-15.3px, -10.941px);
-  }
-}
-@keyframes t_kf_Check_path-trim_0 {
-  0% {
-    stroke-dasharray: 0 1;
-    visibility: hidden;
-  }
-  19.95% {
-    animation-timing-function: cubic-bezier(0.45, 1.45, 0.8, 1);
-    stroke-dasharray: 0 1;
-    visibility: hidden;
-  }
-  50.05% {
-    stroke-dasharray: 1 1;
-    visibility: visible;
-  }
-  100% {
-    stroke-dasharray: 1 1;
-    visibility: visible;
-  }
-}
-#t_Check {
-  transform-origin: 0 0;
-  stroke-dashoffset: 0;
-  animation:
-    t_kf_Check_transform_0 2s linear infinite,
-    t_kf_Check_path-trim_0 2s linear infinite;
-}
-</style>
 <g id="t_Frame_2" clip-path="url(#t_clip0_2899_24655)">
 <path id="t_Vector" opacity="0.2" transform="translate(11.9829 49.7219)" d="M38.0338 3.0762C38.0338 3.47266 37.5723 3.85443 36.7342 4.1995C33.9758 5.35216 27.0852 6.16709 19.0222 6.16709C14.2322 6.16709 9.8559 5.88076 6.51402 5.40355C5.96765 5.32279 5.4425 5.24203 4.95447 5.15393C1.87782 4.6033 0 3.87646 0 3.0762C0 2.40076 1.32084 1.78405 3.56468 1.27747C4.9863 0.95443 6.78455 0.682785 8.85864 0.469873C9.8506 0.367089 10.9062 0.278986 12.0096 0.212909C12.8477 0.154175 13.7123 0.117466 14.6035 0.0807572C15.8395 0.0293648 17.1126 0 18.4334 0H19.0063C22.014 0 24.8572 0.110127 27.3875 0.315697C27.7535 0.345064 28.1249 0.374429 28.475 0.411138C28.7031 0.433163 28.9365 0.455189 29.1699 0.477214C31.244 0.690126 33.0422 0.961773 34.4744 1.28481C36.713 1.79139 38.0285 2.41544 38.0285 3.08355" fill="#14181C" fill-opacity="0.5"/>
 <path id="t_circle" transform="translate(6.94961 4.96413)" d="M49 24.5C49 38.0312 38.0312 49 24.5 49C10.9687 49 0 38.0312 0 24.5C0 10.9687 10.9687 0 24.5 0C38.0312 0 49 10.9687 49 24.5Z" fill="#229F64"/>
@@ -4955,113 +5084,7 @@ body{font-size:14px}
   addEventListener("scroll",spy,{passive:true});addEventListener("resize",spy);spy();
 })();
 </script>
-<style id="portfolio-skin">
-/* portfolio skin: Hannah's system (Poppins, Libre Baskerville, violet #4b4bc8, pink #ef8c92, off-white) */
-:root{--bg:#fcfcfd;--ink:#14181c;--body:#3f454b;--muted:#666e75;--faint:#9aa1a7;--line:#ececf2;--box:#f6f6fd;--rose:#fdf0f1;--iris:#4b4bc8;--iris-soft:#ececf7;--rose-strong:#ef8c92;--sans:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Libre Baskerville",Georgia,serif}
-html,body{background:var(--bg)!important}
-body{font-family:var(--sans)!important;font-size:16px;line-height:1.7;color:var(--ink)}
-@media (hover:hover) and (pointer:fine){body,a,button{cursor:url(brand/cur-32.png) 16 16,auto;cursor:image-set(url(brand/cur-32.png) 1x,url(brand/cur-64.png) 2x) 16 16,auto}}
-a{transition:color .25s}
-/* header (same as portfolio) */
-.pf-h{max-width:1440px;margin:0 auto;box-sizing:border-box;padding:32px 80px;display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:center;font-family:var(--sans)}
-.pf-logo{display:flex;align-items:center;gap:8px;justify-self:start;text-decoration:none;color:var(--ink)}
-.pf-logo img{width:56px;height:56px;display:block}
-.pf-logo span{writing-mode:vertical-rl;font-family:"Noto Serif TC",serif;font-weight:900;font-size:21px;line-height:1;letter-spacing:.02em}
-.pf-nav{display:grid;grid-template-columns:repeat(3,88px);justify-items:center;font-size:15px;position:relative}
-.pf-nav a{color:var(--muted);text-decoration:none;padding:8px 2px}.pf-nav a:hover,.pf-nav a[aria-current]{color:var(--ink)}
-.pf-nav::after{content:'';position:absolute;bottom:-2px;left:26px;width:36px;height:2px;border-radius:2px;background:var(--iris)}
-.pf-ics{display:flex;justify-content:flex-end;align-items:center;gap:20px}
-.ic{color:var(--ink);display:inline-flex;padding:6px}.ic:hover{color:var(--iris)}
-/* type: Baskerville headings */
-.head h1{font-family:var(--serif)!important;font-weight:700!important;font-size:clamp(34px,4.4vw,50px)!important;line-height:1.14!important;letter-spacing:-.045em!important}
-.sec h2,.ov h2,.thanks h2,.big-learn h2{font-family:var(--serif)!important;font-weight:700!important;letter-spacing:-.04em!important;line-height:1.24!important}
-.sec h2,.ov h2,.thanks h2{font-size:30px!important}
-.sub h3,.card h3{font-family:var(--sans);font-weight:500;letter-spacing:-.01em}
-.big-learn p{font-family:var(--serif)!important;letter-spacing:-.03em}
-.big-learn em{font-style:italic!important;font-weight:400!important;background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;color:#ef8c92!important}
-.rec blockquote{font-family:var(--serif)!important;font-size:19px!important;line-height:1.6!important;letter-spacing:-.02em!important}
-/* labels: Poppins instead of mono */
-.lab,.meta dt,.card .n,.chg dt,.bl-k,.vs-mid,.icon .tile em,.leg,.chips em,.new,.moves .i,.moves .s small,.private,.flow span,.to em,.laptop .tag,.wsfig .blurbox span,.strips.sheet .itag,.ksteps li span,.pname,.spec dt,.dur span,.tok .v,.eases b,.strip.ai span,.moves button .s::after{font-family:var(--sans)!important;letter-spacing:0!important}
-.lab{font-size:13px!important;font-weight:500;color:var(--iris)!important}
-.meta dt{font-size:13px;color:var(--muted)}
-.card .n,.ksteps li span{color:var(--iris)!important;font-weight:500}
-.client i{background:var(--iris)!important;box-shadow:12px 0 0 #ef8c92!important}
-/* flat panels instead of gradient washes */
-.cover{background:var(--box)!important}
-.ov{background:var(--box)!important}
-.hmw,.rec,.reframe,.vs-b,.mapcol:first-child,.ksteps li.kdes{background:var(--rose)!important}
-.thanks,.intent,.demo.ai{background:var(--box)!important}
-.demo.vit{background:#faf8f4!important}
-.made a:nth-child(3) .g{background:var(--iris-soft)!important}
-.big-learn{background:#1d1d3a!important}
-.rec .qm,.rec::before{color:#f6c3c7!important}
-.hmw .lab,.vs-b .lab,.rec .rl,.rf-l .lab,.mapcol:first-child .lab{color:#c2545d!important}
-.toc a.on::before{background:var(--iris)!important}
-.vs-mid{color:var(--iris)!important;box-shadow:0 0 0 1px var(--line)!important}
-.made a:hover,.outs div:hover,.learn div:hover{background:#ededfa!important}
-.credit a:hover{color:var(--iris)}
-/* back link + footer (same as portfolio) */
-.pf-next{max-width:900px;margin:96px auto 0;padding:0 24px}
-.pf-back{font-size:15px;color:var(--ink);text-decoration:none;display:inline-flex;gap:8px}.pf-back span{color:var(--iris);transition:transform .3s}.pf-back:hover{color:var(--iris)}.pf-back:hover span{transform:translateX(-3px)}
-.pf-f{background:#f6f6fd;padding:0 80px 40px;margin-top:96px;font-family:var(--sans)}
-.pf-fi{max-width:1280px;margin:0 auto;border-top:1px solid #e3e3f1;padding-top:96px}
-.pf-fg{display:flex;justify-content:space-between;gap:48px;align-items:flex-start;flex-wrap:wrap}
-.pf-f h2{margin:0 0 28px;font-family:var(--serif);font-weight:700;font-size:52px;line-height:1.1;letter-spacing:-.05em;color:var(--iris)}
-.pf-f h2 em{font-style:italic;font-weight:400;letter-spacing:-.02em}
-.pf-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.pf-em{font-size:26px;color:var(--ink);text-decoration:none;letter-spacing:-.01em;background:linear-gradient(var(--iris),var(--iris)) 0 100%/100% 2px no-repeat;padding-bottom:4px}.pf-em:hover{color:var(--iris)}
-.cpb{border:0;background:none;padding:6px;color:var(--muted);display:inline-grid;border-radius:8px}.cpb:hover{color:var(--iris);background:#ececf7}
-.cpb>span{grid-area:1/1;transition:opacity .2s,transform .2s}.cpb .c2{opacity:0;transform:scale(.6);color:var(--iris)}.cpb.done .c1{opacity:0;transform:scale(.6)}.cpb.done .c2{opacity:1;transform:none}
-.pf-div{width:1px;height:24px;background:#dcdcea;margin:0 10px}
-.pf-col{display:flex;flex-direction:column;gap:14px;font-size:17px;min-width:120px}
-.pf-col p{margin:0 0 4px;font-size:13px;color:var(--muted)}
-.pf-col a{color:var(--ink);text-decoration:none;width:max-content}.pf-col a:hover{color:var(--iris)}
-.pf-col .ar{display:inline-block;color:var(--iris);transition:transform .3s}.pf-col a:hover .ar{transform:translate(2px,-2px)}
-.pf-bot{display:flex;justify-content:space-between;gap:24px;margin-top:96px;font-size:13px;color:var(--muted)}.pf-bot p{margin:0}
-@media (max-width:820px){.pf-h{padding:20px 24px;grid-template-columns:auto 1fr}.pf-ics{display:none}.pf-nav{justify-self:end;grid-template-columns:repeat(3,64px)}.pf-nav::after{left:14px}.pf-f{padding:0 24px 32px}.pf-f h2{font-size:40px}.pf-em{font-size:20px}}
-footer.pf-f{max-width:none!important;width:auto!important;margin:96px 0 0!important;border-top:0!important;display:block!important;padding:0 80px 40px!important;font-size:inherit!important;color:var(--ink)!important}
-.pf-next{max-width:948px!important;padding:0 24px!important}
-.rf-r .new2{background:var(--iris)!important;box-shadow:0 10px 20px -10px rgba(75,75,200,.6)!important}
-.rf-r .ar{color:var(--iris)!important}
-@media (max-width:820px){footer.pf-f{padding:0 24px 32px!important}}
-.pf-next{max-width:808px!important}
-.toc.pf-hide{opacity:0!important;pointer-events:none!important}
-.toc{transition:opacity .4s ease,transform .4s ease!important}
-.toc.pf-pre{opacity:0!important;pointer-events:none!important;transform:translate(-8px,-50%)!important}
-
-
-/* trimmed: hide extras (kept in DOM so scripts still find them) */
-.owned,.made,.ins small,.reframe,.dials,.dialnote,.legend,.set,.set+.cap,.eqline,.bl-row,.rec .qm{display:none!important}
-.sec h2,.ov h2,.thanks h2{font-size:40px!important;letter-spacing:-.05em!important}
-.ov h2{margin-bottom:14px}
-.sub h3,.ihead h3{font-family:var(--serif)!important;font-weight:700!important;font-size:26px!important;letter-spacing:-.04em!important}
-.head h1{font-size:clamp(40px,5vw,60px)!important;letter-spacing:-.05em!important}
-.pf-h2{font-family:var(--serif);font-weight:700;font-size:40px;letter-spacing:-.05em;line-height:1.2;margin:88px 0 20px}
-.pf-top-back{display:inline-flex;gap:8px;align-items:center;font-size:15px;color:var(--muted);text-decoration:none;margin:0 0 16px}
-.pf-top-back span{color:var(--iris);transition:transform .3s}.pf-top-back:hover{color:var(--ink)}.pf-top-back:hover span{transform:translateX(-3px)}
-</style>
 <script>(()=>{const t=document.querySelector(".toc"),f=document.querySelector(".pf-next");if(t&&f&&"IntersectionObserver" in window)new IntersectionObserver(e=>t.classList.toggle("pf-hide",e[0].isIntersecting||e[0].boundingClientRect.top<0)).observe(f);const o=document.getElementById("overview");if(t&&o){const u=()=>t.classList.toggle("pf-pre",o.getBoundingClientRect().top>innerHeight*.6);u();addEventListener("scroll",u,{passive:true});addEventListener("resize",u)}})()</script>
-<style id="thanks-fix">.wide.thanks-w{max-width:808px!important;margin-left:auto!important;margin-right:auto!important;padding:0 24px!important;box-sizing:border-box}.thanks{padding:0!important;background:none!important;border-radius:0!important;margin-top:88px!important}.thanks .bento{gap:8px;margin-top:20px}.thanks .bento figure{border-radius:12px}.thanks .bento .b1,.thanks .bento .b3,.thanks .bento .b4{aspect-ratio:16/10!important}.thanks .bento figcaption{font-size:11.5px;padding:3px 9px;left:8px;bottom:8px}</style>
-<!-- page transition: slide in from the right on arrival, slide out to the right when going back to work -->
-<style id="pt-css">
-html.pt-in body>*:not(.pf-h):not(script):not(style){animation:ptIn .28s cubic-bezier(.2,.8,.2,1) backwards}
-@keyframes ptIn{from{opacity:0;transform:translate3d(24px,0,0)}}
-html.pt-out body>*:not(.pf-h):not(script):not(style){transition:transform .18s cubic-bezier(.5,0,.75,0),opacity .18s ease-in;transform:translate3d(24px,0,0);opacity:0}
-@media (prefers-reduced-motion:reduce){html.pt-in body,html.pt-out body>*:not(.pf-h):not(script):not(style){animation:none!important;transition:none!important;transform:none!important;opacity:1!important}}
-</style>
-<script>
-(function(){
-  var HOME="3EAfC5cSFHb2LU8uK5rx2M",H=document.documentElement,reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function arrive(){H.classList.remove("pt-out");if(reduce)return;H.classList.add("pt-in");setTimeout(function(){H.classList.remove("pt-in")},400)}
-  arrive();addEventListener("pageshow",function(e){if(e.persisted)arrive()});
-  document.addEventListener("click",function(e){
-    var a=e.target.closest&&e.target.closest("a[href^='/']:not([href^='//'])");
-    if(!a||a.dataset.ptGo||reduce||e.metaKey||e.ctrlKey||e.shiftKey)return;
-    e.preventDefault();H.classList.remove("pt-in");H.classList.add("pt-out");
-    setTimeout(function(){a.dataset.ptGo=1;a.click();delete a.dataset.ptGo;setTimeout(function(){H.classList.remove("pt-out")},1200)},180);
-  },true);
-})();
-</script>
 </body>
 
 </html>

@@ -36,13 +36,86 @@ ICON_LINKS = (
 HEAD_EXTRA = '<meta name="viewport" content="width=device-width, initial-scale=1">\n' + ICON_LINKS
 
 
-# Coming back with the browser's back button restores the work page from cache with the
-# slide-out still applied; put the content back right away.
-RESTORE_JS = (
-    "<script>addEventListener('pageshow',function(e){if(!e.persisted)return;"
-    "document.querySelectorAll('header ~ *').forEach(function(el){el.style.transition='none';"
-    "el.style.transform='';el.style.opacity=''});});</script>\n"
-)
+# Page transitions. One mechanism for every page: the browser's cross-document View
+# Transitions. The site header is its own layer and stays still; the rest of the page
+# slides 32px and fades (old page out in .18s, new page in in .28s). Moving right in the
+# nav (work -> case study -> craft -> about) slides forward, moving left slides back.
+# Entry animations that were meant for a first visit are switched off on in-site visits,
+# and the nav underline slides from the tab you actually came from.
+# Browsers without View Transitions just navigate; reduced motion turns it all off.
+NAV_HEAD = r"""<script>(function(){
+var H=document.documentElement;
+function rank(u){try{u=new URL(u,location.href)}catch(e){return null}
+if(u.origin!==location.origin)return null;var p=u.pathname;
+if(p==="/"||p==="/index.html")return 0;if(/^\/(delight|motimates)\//.test(p))return .5;
+if(/^\/craft\//.test(p))return 1;if(/^\/about\//.test(p))return 2;return null}
+function tab(r){return r===null?null:Math.floor(r)}
+function from(){var a=window.navigation&&navigation.activation;
+if(a){if(a.from&&a.from.url)return a.from.url;if(a.navigationType)return null}
+return document.referrer||null}
+function apply(){var f=from(),rf=f?rank(f):null,rt=rank(location.href);
+if(rf===null||rt===null){H.removeAttribute("data-hc-from");return false}
+H.classList.add("hc-nav");H.setAttribute("data-dir",rt<rf?"back":"fwd");
+var tf=tab(rf),tt=tab(rt);if(tf!==tt){H.setAttribute("data-hc-from","");H.style.setProperty("--hc-from",tf)}else H.removeAttribute("data-hc-from");
+return true}
+apply();
+function offTop(){var h=document.querySelector("[data-site-header]");if(h)h.style.viewTransitionName=h.getBoundingClientRect().bottom<=0?"none":""}
+addEventListener("pagereveal",function(e){if(!e.viewTransition)return;if(!apply()){e.viewTransition.skipTransition();return}offTop();
+e.viewTransition.finished.then(function(){var h=document.querySelector("[data-site-header]");if(h)h.style.viewTransitionName=""})});
+addEventListener("pageswap",function(e){if(e.viewTransition)offTop()});
+})();</script>
+<style id="hc-vt">
+@view-transition{navigation:auto}
+[data-site-header]{view-transition-name:hc-header}
+::view-transition-group(hc-header),::view-transition-new(hc-header){animation:none}
+::view-transition-old(hc-header){display:none}
+::view-transition-old(hc-header):only-child{display:block;animation:hc-fade .18s cubic-bezier(.4,0,1,1) reverse both}
+::view-transition-new(hc-header):only-child{animation:hc-fade .23s .07s cubic-bezier(.2,.8,.2,1) both}
+@keyframes hc-fade{from{opacity:0}}
+::view-transition-old(root){animation:hc-out .18s cubic-bezier(.4,0,1,1) both}
+::view-transition-new(root){animation:hc-in .23s .07s cubic-bezier(.2,.8,.2,1) both}
+html[data-dir=back]::view-transition-old(root){animation-name:hc-out-back}
+html[data-dir=back]::view-transition-new(root){animation-name:hc-in-back}
+@keyframes hc-out{to{opacity:0;transform:translateX(-32px)}}
+@keyframes hc-in{from{opacity:0;transform:translateX(32px)}}
+@keyframes hc-out-back{to{opacity:0;transform:translateX(32px)}}
+@keyframes hc-in-back{from{opacity:0;transform:translateX(-32px)}}
+html.hc-nav .in:not(.qiao),html.hc-nav .ink,html.hc-nav .fi{animation:none!important}
+html.hc-nav .qiao{animation-name:none,drift!important}
+html[data-hc-from] .nav{--from:var(--hc-from)!important}
+html:not([data-hc-from]) .nav::after{animation:none!important}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+</style>
+"""
+
+# Old hand-rolled slide (JS delays + inline transforms) that this replaces.
+OLD_ONCLICK = re.compile(r'\s*onclick="if\(this\.dataset\.ptGo\)[^"]*"')
+OLD_PT_CSS = re.compile(r'(<!-- page transition:[^>]*-->\s*)?<style id="pt-css">.*?</style>\s*', re.S)
+OLD_PT_JS = re.compile(r'<script>\s*\(function\(\)\{\s*var HOME="[^"]*".*?\}\)\(\);\s*</script>\s*', re.S)
+
+RESUME_URL = "https://drive.google.com/file/d/1_jbQkRSpCjngybICvgIXn2heDDlUcLrd/view?usp=sharing"
+
+
+def styles_to_head(s):
+    # Some pages carry <style> blocks at the end of <body>. The browser can paint (and a
+    # view transition can reveal) the page before it parses them, which flashes unstyled
+    # content. Move them, in order, to the end of <head>.
+    head, sep, body = s.partition("<body")
+    found = []
+    body = re.sub(r"<style\b[^>]*>.*?</style>\s*", lambda m: found.append(m.group(0)) or "", body, flags=re.S)
+    return head.replace("</head>", "".join(found) + "</head>", 1) + sep + body
+
+
+def transitions(s):
+    s = OLD_ONCLICK.sub("", s)
+    s = OLD_PT_CSS.sub("", s)
+    s = OLD_PT_JS.sub("", s)
+    if "ptGo" in s or 'id="pt-css"' in s or "HOME=" in s:
+        raise SystemExit("old page transition code left in output")
+    s = styles_to_head(s)
+    s = s.replace("<header", "<header data-site-header", 1)
+    s = s.replace("</head>", NAV_HEAD + "</head>", 1)
+    return s
 
 
 # The brush loader is for first visits only. Hide it before first paint when the visitor
@@ -80,6 +153,8 @@ def common_fixes(s):
     for old, new in CASE_URLS.items():
         s = s.replace(f'href="{old}" target="_blank" rel="noopener"', f'href="{new}"')
         s = s.replace(f'href="{old}"', f'href="{new}"')
+    # Any resume placeholder goes to her resume.
+    s = s.replace('href="#resume"', f'href="{RESUME_URL}" target="_blank" rel="noopener"')
     # mailto links only had target=_blank for the sandboxed canvas.
     s = re.sub(r'(href="mailto:[^"]*")\s+target="_blank"(\s+rel="noopener")?', r"\1", s)
     return s
@@ -127,8 +202,8 @@ def build_board(name, boards, blobmap, used, out):
     for board, route in ROUTE.items():
         doc = re.sub(rf'href="{re.escape(board)}(#[^"]*)?"', lambda mm, r=route: f'href="{r}{mm.group(1) or ""}"', doc)
     doc = common_fixes(doc)
+    doc = transitions(doc)
     if name == "Main.dc.html":
-        doc = doc.replace("</body>", RESTORE_JS + "</body>")
         doc = doc.replace("</head>", SKIP_LOADER + "</head>", 1)
     if "_blob" in doc or ".dc.html" in doc:
         raise SystemExit(f"{name}: unresolved canvas reference left in output")
@@ -147,11 +222,10 @@ def fix_case_study(path):
     )
     s = s.replace(f'href="{CANVAS_URL}"', 'href="/"')
     s = re.sub(r'<link rel="icon"[^>]*href="brand/favicon.png"[^>]*>', ICON_LINKS.strip(), s)
-    # The slide-out script looked for links to the canvas artifact; on the site they point at /.
-    s = s.replace("\"a[href*='\"+HOME+\"']\"", "\"a[href^='/']:not([href^='//'])\"")
     # Load the heavy prototype iframes only when they come near the screen.
     s = re.sub(r'<iframe(?![^>]*loading=)', '<iframe loading="lazy"', s)
     s = common_fixes(s)
+    s = transitions(s)
     if "claude.ai/artifact" in s:
         raise SystemExit(f"{path}: artifact link left in output")
     open(path, "w", encoding="utf-8").write(s)

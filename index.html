@@ -35,15 +35,58 @@ a{color:#14181c;text-decoration:none;transition:color .25s}a:hover{color:#4b4bc8
 .fcol{display:flex;flex-direction:column;gap:12px;font-size:15px}.fcol a{color:#14181c;width:max-content}.fcol a:hover{color:#4b4bc8}.fh{margin:0 0 4px;font-size:13px;color:#666e75}.fcol{font-size:17px;gap:14px}.ar{display:inline-block;color:#4b4bc8;transition:transform .3s}.fcol a:hover .ar{transform:translate(2px,-2px)}
 .nav{position:relative}.nav a[aria-current]::after{display:none}.nav::after{content:'';position:absolute;bottom:-2px;left:calc(var(--i) * 88px + 26px);width:36px;height:2px;border-radius:2px;background:#4b4bc8;animation:navslide .55s cubic-bezier(.65,0,.25,1) both}@keyframes navslide{from{transform:translateX(calc((var(--from) - var(--i)) * 88px))}}@keyframes slidein{from{opacity:0;transform:translate3d(-20px,0,0)}}.in:not(.qiao){animation-name:slidein}
 </style>
+<style>#hc-loader{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#fcfcfd;animation:hcOut .6s 2.4s cubic-bezier(.4,0,.2,1) forwards !important}@keyframes hcOut{to{opacity:0;visibility:hidden}}@media (prefers-reduced-motion:reduce){#hc-loader{display:none !important}}</style><script>(function(){
+var H=document.documentElement;
+function rank(u){try{u=new URL(u,location.href)}catch(e){return null}
+if(u.origin!==location.origin)return null;var p=u.pathname;
+if(p==="/"||p==="/index.html")return 0;if(/^\/(delight|motimates)\//.test(p))return .5;
+if(/^\/craft\//.test(p))return 1;if(/^\/about\//.test(p))return 2;return null}
+function tab(r){return r===null?null:Math.floor(r)}
+function from(){var a=window.navigation&&navigation.activation;
+if(a){if(a.from&&a.from.url)return a.from.url;if(a.navigationType)return null}
+return document.referrer||null}
+function apply(){var f=from(),rf=f?rank(f):null,rt=rank(location.href);
+if(rf===null||rt===null){H.removeAttribute("data-hc-from");return false}
+H.classList.add("hc-nav");H.setAttribute("data-dir",rt<rf?"back":"fwd");
+var tf=tab(rf),tt=tab(rt);if(tf!==tt){H.setAttribute("data-hc-from","");H.style.setProperty("--hc-from",tf)}else H.removeAttribute("data-hc-from");
+return true}
+apply();
+function offTop(){var h=document.querySelector("[data-site-header]");if(h)h.style.viewTransitionName=h.getBoundingClientRect().bottom<=0?"none":""}
+addEventListener("pagereveal",function(e){if(!e.viewTransition)return;if(!apply()){e.viewTransition.skipTransition();return}offTop();
+e.viewTransition.finished.then(function(){var h=document.querySelector("[data-site-header]");if(h)h.style.viewTransitionName=""})});
+addEventListener("pageswap",function(e){if(e.viewTransition)offTop()});
+})();</script>
+<style id="hc-vt">
+@view-transition{navigation:auto}
+[data-site-header]{view-transition-name:hc-header}
+::view-transition-group(hc-header),::view-transition-new(hc-header){animation:none}
+::view-transition-old(hc-header){display:none}
+::view-transition-old(hc-header):only-child{display:block;animation:hc-fade .18s cubic-bezier(.4,0,1,1) reverse both}
+::view-transition-new(hc-header):only-child{animation:hc-fade .23s .07s cubic-bezier(.2,.8,.2,1) both}
+@keyframes hc-fade{from{opacity:0}}
+::view-transition-old(root){animation:hc-out .18s cubic-bezier(.4,0,1,1) both}
+::view-transition-new(root){animation:hc-in .23s .07s cubic-bezier(.2,.8,.2,1) both}
+html[data-dir=back]::view-transition-old(root){animation-name:hc-out-back}
+html[data-dir=back]::view-transition-new(root){animation-name:hc-in-back}
+@keyframes hc-out{to{opacity:0;transform:translateX(-32px)}}
+@keyframes hc-in{from{opacity:0;transform:translateX(32px)}}
+@keyframes hc-out-back{to{opacity:0;transform:translateX(32px)}}
+@keyframes hc-in-back{from{opacity:0;transform:translateX(-32px)}}
+html.hc-nav .in:not(.qiao),html.hc-nav .ink,html.hc-nav .fi{animation:none!important}
+html.hc-nav .qiao{animation-name:none,drift!important}
+html[data-hc-from] .nav{--from:var(--hc-from)!important}
+html:not([data-hc-from]) .nav::after{animation:none!important}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+</style>
 <script>try{if(document.referrer&&new URL(document.referrer).origin===location.origin)document.documentElement.classList.add('hc-skip')}catch(e){}</script>
 <style>html.hc-skip #hc-loader{display:none!important}</style>
 </head>
 <body>
 <div style="font-family: Poppins, system-ui, sans-serif; color: #14181c; background: #fcfcfd; min-height: 100vh">
-<div id="hc-loader" aria-hidden="true"><img src="/assets/hc-loader-animated.svg" alt="" width="128" height="128" style="width: clamp(88px,14vw,128px); height: auto"><img alt="" width="1" height="1" style="position: absolute; opacity: 0" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onload="try{if(document.referrer&amp;&amp;new URL(document.referrer).origin===location.origin){this.parentNode.remove()}}catch(e){}"><style>#hc-loader{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#fcfcfd;animation:hcOut .6s 2.4s cubic-bezier(.4,0,.2,1) forwards !important}@keyframes hcOut{to{opacity:0;visibility:hidden}}@media (prefers-reduced-motion:reduce){#hc-loader{display:none !important}}</style></div>
+<div id="hc-loader" aria-hidden="true"><img src="/assets/hc-loader-animated.svg" alt="" width="128" height="128" style="width: clamp(88px,14vw,128px); height: auto"><img alt="" width="1" height="1" style="position: absolute; opacity: 0" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onload="try{if(document.referrer&amp;&amp;new URL(document.referrer).origin===location.origin){this.parentNode.remove()}}catch(e){}"></div>
 
 <!-- Nav: logo + 巧兒 lockup, lowercase links -->
-<header class="wrap" style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 32px 80px; align-items: center; display: grid; grid-template-columns: 1fr auto 1fr; gap: 24px">
+<header data-site-header class="wrap" style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 32px 80px; align-items: center; display: grid; grid-template-columns: 1fr auto 1fr; gap: 24px">
 <a href="/" style="display: flex; align-items: center; gap: 8px; justify-self: start" aria-label="Hannah Cheng 巧兒, home">
 <span aria-hidden="true" style="display: block; width: 56px; height: 56px; background-color: currentColor; transition: background-color .25s; -webkit-mask: url(/assets/hc-logo-black.svg) center / contain no-repeat; mask: url(/assets/hc-logo-black.svg) center / contain no-repeat"></span>
 <span aria-hidden="true" style="writing-mode: vertical-rl; font-family: 'Noto Serif TC', serif; font-weight: 900; font-size: 21px; line-height: 1; letter-spacing: 0.02em">巧兒</span>
@@ -82,7 +125,7 @@ product <span style="white-space: nowrap">designer,<img src="/assets/1085bc00352
 <h3 style="margin: 0; font-weight: 500; font-size: 30px; line-height: 1.2; letter-spacing: -0.01em"><span class="lr"><span>Delight Motion</span></span></h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #4a5058">A motion system for AIA's Qi design system, taken from principles through to working prototypes the team could ship.</p>
 <p style="margin: 0; font-size: 13px; line-height: 1.6; color: #666e75">AIA Group · UX engineering intern · Summer 2026</p>
-<a href="/delight/" class="btn" onclick="if(this.dataset.ptGo)return;var a=this;if(event.metaKey||event.ctrlKey||matchMedia('(prefers-reduced-motion: reduce)').matches)return;event.preventDefault();var els=document.querySelectorAll('header ~ *');els.forEach(function(e){e.style.transition='transform .18s cubic-bezier(.5,0,.75,0),opacity .18s ease-in';e.style.transform='translate3d(-24px,0,0)';e.style.opacity=0});setTimeout(function(){a.dataset.ptGo=1;a.click();delete a.dataset.ptGo;setTimeout(function(){els.forEach(function(e){e.style.transform='';e.style.opacity=''})},700)},180)" style="align-self: flex-start; margin-top: 8px; display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; border-radius: 999px; background: #4b4bc8; color: #ffffff; font-size: 15px; font-weight: 500"><svg class="a1" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg><span class="t">read case study</span> <svg class="a2" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a href="/delight/" class="btn" style="align-self: flex-start; margin-top: 8px; display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; border-radius: 999px; background: #4b4bc8; color: #ffffff; font-size: 15px; font-weight: 500"><svg class="a1" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg><span class="t">read case study</span> <svg class="a2" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </article>
 
@@ -104,7 +147,7 @@ product <span style="white-space: nowrap">designer,<img src="/assets/1085bc00352
 <h3 style="margin: 0; font-weight: 500; font-size: 30px; line-height: 1.2; letter-spacing: -0.01em"><span class="lr"><span>MotiMates</span></span></h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #4a5058">A co-focus app where friends start study sessions together and approve each other's requests to unlock a blocked app.</p>
 <p style="margin: 0; font-size: 13px; line-height: 1.6; color: #666e75">Personal project · Design and Expo build · Fall 2025</p>
-<a href="/motimates/" class="btn" onclick="if(this.dataset.ptGo)return;var a=this;if(event.metaKey||event.ctrlKey||matchMedia('(prefers-reduced-motion: reduce)').matches)return;event.preventDefault();var els=document.querySelectorAll('header ~ *');els.forEach(function(e){e.style.transition='transform .18s cubic-bezier(.5,0,.75,0),opacity .18s ease-in';e.style.transform='translate3d(-24px,0,0)';e.style.opacity=0});setTimeout(function(){a.dataset.ptGo=1;a.click();delete a.dataset.ptGo;setTimeout(function(){els.forEach(function(e){e.style.transform='';e.style.opacity=''})},700)},180)" style="align-self: flex-start; margin-top: 8px; display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; border-radius: 999px; background: #4b4bc8; color: #ffffff; font-size: 15px; font-weight: 500"><svg class="a1" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg><span class="t">read case study</span> <svg class="a2" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a href="/motimates/" class="btn" style="align-self: flex-start; margin-top: 8px; display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; border-radius: 999px; background: #4b4bc8; color: #ffffff; font-size: 15px; font-weight: 500"><svg class="a1" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg><span class="t">read case study</span> <svg class="a2" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </article>
 
@@ -139,6 +182,5 @@ product <span style="white-space: nowrap">designer,<img src="/assets/1085bc00352
 </footer>
 
 </div>
-<script>addEventListener('pageshow',function(e){if(!e.persisted)return;document.querySelectorAll('header ~ *').forEach(function(el){el.style.transition='none';el.style.transform='';el.style.opacity=''});});</script>
 </body>
 </html>
