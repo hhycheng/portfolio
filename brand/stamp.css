@@ -1,0 +1,12 @@
+/* contact section: soft pink panel + logo stamp (Hannah, 2026-12-17) */
+footer.hc-contact{background:#fbe8e9!important;position:relative;overflow:hidden;isolation:isolate}
+footer.hc-contact>*{position:relative;z-index:1}
+footer.hc-contact [style*="border-top"],footer.hc-contact .pf-fi{border-top-color:transparent!important}
+footer.hc-contact .cp:hover,footer.hc-contact .cpb:hover{background:#f6d5d8!important}
+footer.hc-contact .hc-ink{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hc-stamp{position:absolute;width:64px;height:64px;margin:-32px 0 0 -32px;background:#4b4bc8;opacity:.9;
+  -webkit-mask:url(/brand/stamp-logo.svg) center/contain no-repeat;mask:url(/brand/stamp-logo.svg) center/contain no-repeat;
+  transform:rotate(var(--r,0deg));animation:hc-press .26s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes hc-press{0%{opacity:0;transform:rotate(var(--r)) scale(1.35)}60%{opacity:.95}100%{opacity:.9;transform:rotate(var(--r)) scale(1)}}
+@media (hover:hover) and (pointer:fine){footer.hc-contact{cursor:url(/brand/stamp-cursor-40.png) 20 20,crosshair;cursor:image-set(url(/brand/stamp-cursor-40.png) 1x,url(/brand/stamp-cursor-80.png) 2x) 20 20,crosshair}}
+@media (prefers-reduced-motion:reduce){.hc-stamp{animation:none}}

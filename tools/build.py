@@ -118,6 +118,16 @@ def styles_to_head(s):
     return head.replace("</head>", "".join(found) + "</head>", 1) + sep + body
 
 
+STAMP_HEAD = '<link rel="stylesheet" href="/brand/stamp.css">\n<script src="/brand/stamp.js" defer></script>\n'
+
+
+def stamp(s):
+    # Contact footer: pink panel + logo stamp cursor (brand/stamp.css, brand/stamp.js).
+    if "/brand/stamp.js" not in s:
+        s = s.replace("</head>", STAMP_HEAD + "</head>", 1)
+    return s
+
+
 def transitions(s):
     s = OLD_ONCLICK.sub("", s)
     s = OLD_PT_CSS.sub("", s)
@@ -127,7 +137,7 @@ def transitions(s):
     s = styles_to_head(s)
     s = s.replace("<header", "<header data-site-header", 1)
     s = s.replace("</head>", NAV_HEAD + "</head>", 1)
-    return s
+    return stamp(s)
 
 
 # The brush loader is for first visits only. Hide it before first paint when the visitor
