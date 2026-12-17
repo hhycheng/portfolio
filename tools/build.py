@@ -104,7 +104,8 @@ OLD_ONCLICK = re.compile(r'\s*onclick="if\(this\.dataset\.ptGo\)[^"]*"')
 OLD_PT_CSS = re.compile(r'(<!-- page transition:[^>]*-->\s*)?<style id="pt-css">.*?</style>\s*', re.S)
 OLD_PT_JS = re.compile(r'<script>\s*\(function\(\)\{\s*var HOME="[^"]*".*?\}\)\(\);\s*</script>\s*', re.S)
 
-RESUME_URL = "https://drive.google.com/file/d/1_jbQkRSpCjngybICvgIXn2heDDlUcLrd/view?usp=sharing"
+RESUME_URL = "https://drive.google.com/file/d/1JjKMFz7NoKnto8O2cNbd2gc3O8mOICC2/view?usp=sharing"
+OLD_RESUME_URLS = ["https://drive.google.com/file/d/1_jbQkRSpCjngybICvgIXn2heDDlUcLrd/view?usp=sharing"]
 
 
 def styles_to_head(s):
@@ -164,7 +165,9 @@ def common_fixes(s):
     for old, new in CASE_URLS.items():
         s = s.replace(f'href="{old}" target="_blank" rel="noopener"', f'href="{new}"')
         s = s.replace(f'href="{old}"', f'href="{new}"')
-    # Any resume placeholder goes to her resume.
+    # Any resume placeholder or older resume link goes to her current resume.
+    for u in OLD_RESUME_URLS:
+        s = s.replace(u, RESUME_URL)
     s = s.replace('href="#resume"', f'href="{RESUME_URL}" target="_blank" rel="noopener"')
     # mailto links only had target=_blank for the sandboxed canvas.
     s = re.sub(r'(href="mailto:[^"]*")\s+target="_blank"(\s+rel="noopener")?', r"\1", s)
