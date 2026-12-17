@@ -245,6 +245,25 @@ figure{margin:0}
 @media (max-width:820px){.hstrip{margin:40px -24px 0}.hst{padding:0 24px}.hst img{width:110px;height:110px}}
 .hero .ix .nm{white-space:nowrap}.hero .ix .k{white-space:normal;max-width:180px;line-height:1.4}
 .vid .pc{width:clamp(40px,10cqw,56px);height:auto}.vid .pc svg{width:clamp(14px,3cqw,18px);height:auto}.vid .pl{left:clamp(14px,4cqw,28px);bottom:clamp(14px,4cqw,26px);gap:clamp(8px,2.4cqw,14px)}
+
+/* 05 photography: frames "develop" like a print in the tray as they scroll in */
+.phf{margin:0}.phf img{display:block;width:100%;height:auto;object-fit:cover;border-radius:2px}
+.phf .dv{overflow:clip;border-radius:2px;background:#ecebe6}
+.phf figcaption{display:flex;align-items:baseline;gap:12px;margin-top:12px}
+.phf .fn{font-family:'Libre Baskerville',Georgia,serif;font-style:italic;font-size:13px;color:#4b4bc8;min-width:20px}
+.phf .cap{margin:0}
+.phf .dv img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.phf:hover .dv img{transform:scale(1.025)}
+.ph0{border-radius:2px;background:#f1f1f5;box-shadow:inset 0 0 0 1px #e6e6f2;display:grid;place-items:center}
+.ph0 span{font-family:'Libre Baskerville',Georgia,serif;font-style:italic;font-size:15px;color:#a3a8b4}
+.php .fn{color:#a3a8b4}
+@supports (animation-timeline:view()){
+.phf .dv img{animation:develop linear both;animation-timeline:view();animation-range:entry 5% cover 45%}
+}
+@keyframes develop{from{filter:grayscale(1) sepia(.35) brightness(1.5) contrast(.55) blur(3px);opacity:.35}60%{filter:grayscale(.4) sepia(.15) brightness(1.15) contrast(.85) blur(.5px);opacity:.9}to{filter:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.phf .dv img{animation:none !important;filter:none !important;opacity:1 !important;transform:none !important}}
+@media (max-width:820px){.phg .phf,.phs .phf{grid-column:1 / -1 !important;margin-top:0 !important}.phg,.phs{row-gap:32px}}
+@media (max-width:820px){.grid.phs{grid-template-columns:repeat(3,minmax(0,1fr)) !important;column-gap:12px}.grid.phs>*{grid-column:auto !important;margin-top:0 !important}.phs .ph0{aspect-ratio:2 / 3 !important}.phs .ph0 span{font-size:12px}.phs .cap{display:none}}
 </style>
 <script>(function(){
 var H=document.documentElement;
@@ -314,6 +333,7 @@ html:not([data-hc-from]) .nav::after{animation:none!important}
 <a class="ix" href="#otone"><span class="n">02</span><span class="nm">stanford o-tone <em style="font-style: italic; font-weight: 400">a cappella</em></span><span class="k">show posters, reels, MV, Instagram</span><span class="y">2025–2026<span class="ar">↓</span></span><span class="th" aria-hidden="true"></span></a>
 <a class="ix" href="#changle"><span class="n">03</span><span class="nm">stanford chang le <em style="font-style: italic; font-weight: 400">dance</em></span><span class="k">key art, program, showcase film</span><span class="y">2025<span class="ar">↓</span></span><span class="th" aria-hidden="true"></span></a>
 <a class="ix" href="#well"><span class="n">04</span><span class="nm">the well</span><span class="k">exhibition branding, posters, signage</span><span class="y">2024<span class="ar">↓</span></span><span class="th" aria-hidden="true"></span></a>
+<a class="ix" href="#photography"><span class="n">05</span><span class="nm">photography</span><span class="k">portraits, people, places</span><span class="y">ongoing<span class="ar">↓</span></span><span class="th" aria-hidden="true"></span></a>
 </nav>
 </div>
 <div class="fan" aria-hidden="true">
@@ -469,7 +489,7 @@ html:not([data-hc-from]) .nav::after{animation:none!important}
 <div class="cl-l" style="grid-column: 1 / span 7">
 <div class="cl-in">
 <figure class="rv" style="grid-column: 1 / span 4"><img class="lit" src="/assets/changle-poster.jpg" alt="Seasons Anthology poster, dancers in red with fans under a tree, titled 岁集 in white brush calligraphy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 4px"><figcaption class="cap" style="color: #fcfcfd">show poster</figcaption></figure>
-<figure class="rv dr" style="grid-column: 5 / span 3; margin-top: 64px; --f: -30px"><img class="lit" src="/assets/85e2a3b33074.jpg" alt="Show program listing pieces for spring, summer, autumn and winter" style="display: block; width: 100%; aspect-ratio: 550 / 800; object-fit: cover; border-radius: 4px"><figcaption class="cap" style="color: #fcfcfd">program</figcaption></figure>
+<figure class="rv dr" style="grid-column: 5 / span 3; margin-top: -140px; --f: -30px"><img class="lit" src="/assets/85e2a3b33074.jpg" alt="Show program listing pieces for spring, summer, autumn and winter" style="display: block; width: 100%; aspect-ratio: 550 / 800; object-fit: cover; border-radius: 4px"><figcaption class="cap" style="color: #fcfcfd">program</figcaption></figure>
 <figure class="rv dr" style="grid-column: 1 / span 4; --f: -24px">
 <a class="vid" href="https://www.youtube.com/watch?v=ZJub_3xGJIM" target="_blank" rel="noopener" aria-label="Watch 雨后 After the Rain, a duet, on YouTube"><img class="lit" src="/assets/28348244c388.jpg" alt="" style="aspect-ratio: 16 / 9"><span class="pl" aria-hidden="true"><span class="pc"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7.5 4.8v14.4c0 .8.9 1.3 1.6.9l11.3-7.2c.6-.4.6-1.3 0-1.7L9.1 3.9c-.7-.4-1.6.1-1.6.9z"/></svg></span><span class="vt"><b>雨后 after the rain</b><small>duet</small></span></span><span class="yt" aria-hidden="true">watch on YouTube ↗</span></a>
 <figcaption><p class="cap" style="color: #fcfcfd">choreography <span class="dot">•</span> duet</p></figcaption>
@@ -519,6 +539,32 @@ html:not([data-hc-from]) .nav::after{animation:none!important}
 
 </div>
 </section>
+<!-- 05 Photography -->
+<section id="photography" class="sec ph" style="padding-top: 24px; padding-bottom: 176px">
+<div class="wrap" style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 0 80px; position: relative">
+<div class="grid rv" style="align-items: end">
+<div style="grid-column: 1 / span 9; position: relative">
+<span class="num" aria-hidden="true">5</span>
+<h2 class="h2">photography</h2>
+<p class="role">portraits, people and places</p>
+</div>
+<div style="grid-column: 10 / span 3; text-align: right"><p class="cap">ongoing</p><p class="tl">shot and edited by me</p></div>
+</div>
+<div class="grid phg" style="margin-top: 72px">
+<figure class="phf dr" style="grid-column: 1 / span 8; --f: -20px"><div class="dv"><img src="/assets/photo-01.jpg" alt="Three graduates in white with red stoles posing playfully on the lawn in front of Hoover Tower" style="aspect-ratio: 1800 / 1202"></div><figcaption><span class="fn">01</span><span class="cap">graduation portraits <span class="dot">•</span> stanford</span></figcaption></figure>
+<figure class="phf dr" style="grid-column: 9 / span 4; margin-top: 160px; --f: -70px"><div class="dv"><img src="/assets/photo-02.jpg" alt="Graduate in a white dress and red stole sitting among white agapanthus flowers" style="aspect-ratio: 1202 / 1800"></div><figcaption><span class="fn">02</span><span class="cap">portrait</span></figcaption></figure>
+<figure class="phf dr" style="grid-column: 2 / span 3; margin-top: -160px; --f: -50px"><div class="dv"><img src="/assets/photo-03.jpg" alt="Two graduates in white leaning together on the lawn with Hoover Tower behind them" style="aspect-ratio: 1202 / 1800"></div><figcaption><span class="fn">03</span><span class="cap">friends</span></figcaption></figure>
+<figure class="phf dr" style="grid-column: 5 / span 3; margin-top: -140px; --f: -30px"><div class="dv"><img src="/assets/photo-04.jpg" alt="Two graduates posing under the sandstone arcade of the Main Quad" style="aspect-ratio: 1202 / 1800"></div><figcaption><span class="fn">04</span><span class="cap">the arcade</span></figcaption></figure>
+<figure class="phf dr" style="grid-column: 8 / span 5; margin-top: 72px; --f: -60px"><div class="dv"><img src="/assets/photo-05.jpg" alt="Black and white photo of people walking along a beach below a headland" style="aspect-ratio: 540 / 360"></div><figcaption><span class="fn">05</span><span class="cap">the coast <span class="dot">•</span> black and white</span></figcaption></figure>
+</div>
+<div class="grid phs" style="margin-top: 80px">
+<figure class="phf php" style="grid-column: 2 / span 3"><div class="ph0" style="aspect-ratio: 4 / 3"><span>more soon</span></div><figcaption><span class="fn">06</span><span class="cap">coming soon</span></figcaption></figure>
+<figure class="phf php" style="grid-column: 6 / span 2; margin-top: 48px"><div class="ph0" style="aspect-ratio: 2 / 3"><span>more soon</span></div><figcaption><span class="fn">07</span><span class="cap">coming soon</span></figcaption></figure>
+<figure class="phf php" style="grid-column: 9 / span 3; margin-top: 16px"><div class="ph0" style="aspect-ratio: 3 / 2"><span>more soon</span></div><figcaption><span class="fn">08</span><span class="cap">coming soon</span></figcaption></figure>
+</div>
+</div>
+</section>
+
 
 <footer class="wrap" style="background: #f6f6fd; padding: 0 80px 40px">
 <div style="max-width: 1280px; margin: 0 auto; border-top: 1px solid #e3e3f1; padding-top: 96px">
