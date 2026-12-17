@@ -59,8 +59,19 @@ H.classList.add("hc-nav");H.setAttribute("data-dir",rt<rf?"back":"fwd");
 var tf=tab(rf),tt=tab(rt);if(tf!==tt){H.setAttribute("data-hc-from","");H.style.setProperty("--hc-from",tf)}else H.removeAttribute("data-hc-from");
 return true}
 apply();
+var isWork=rank(location.href)===0,restored=false;
+function restore(){if(!isWork||restored)return;var a=window.navigation&&navigation.activation;
+if(a&&a.navigationType==="traverse"){restored=true;return}
+var f=from();if(!f||rank(f)!==.5)return;if(!document.body)return;restored=true;
+var y=+sessionStorage.getItem("hcWorkY");
+if(!y){var p=new URL(f).pathname,l=document.querySelector('a[href="'+p+'"]');
+if(l){var c=l.closest("article,section,li")||l;y=c.getBoundingClientRect().top+scrollY-Math.max(0,(innerHeight-c.offsetHeight)/2)}}
+if(y)scrollTo({top:y,behavior:"instant"})}
+window.__hcRestore=restore;
+if(isWork)addEventListener("pagehide",function(){sessionStorage.setItem("hcWorkY",String(Math.round(scrollY)))});
+addEventListener("DOMContentLoaded",restore);
 function offTop(){var h=document.querySelector("[data-site-header]");if(h)h.style.viewTransitionName=h.getBoundingClientRect().bottom<=0?"none":""}
-addEventListener("pagereveal",function(e){if(!e.viewTransition)return;if(!apply()){e.viewTransition.skipTransition();return}offTop();
+addEventListener("pagereveal",function(e){restore();if(!e.viewTransition)return;if(!apply()){e.viewTransition.skipTransition();return}offTop();
 e.viewTransition.finished.then(function(){var h=document.querySelector("[data-site-header]");if(h)h.style.viewTransitionName=""})});
 addEventListener("pageswap",function(e){if(e.viewTransition)offTop()});
 })();</script>
@@ -205,6 +216,8 @@ def build_board(name, boards, blobmap, used, out):
     doc = transitions(doc)
     if name == "Main.dc.html":
         doc = doc.replace("</head>", SKIP_LOADER + "</head>", 1)
+        # Coming back from a case study, return to where the visitor was before first paint.
+        doc = doc.replace("</body>", "<script>window.__hcRestore&&__hcRestore()</script>\n</body>", 1)
     if "_blob" in doc or ".dc.html" in doc:
         raise SystemExit(f"{name}: unresolved canvas reference left in output")
 
